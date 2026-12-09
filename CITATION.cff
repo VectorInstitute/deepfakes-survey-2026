@@ -22,6 +22,31 @@ authors:
     affiliation: "Vector Institute for Artificial Intelligence"
 repository-code: "https://github.com/VectorInstitute/deepfakes-survey-2026"
 url: "https://vectorinstitute.github.io/deepfakes-survey-2026/"
+identifiers:
+  - type: doi
+    value: 10.2139/ssrn.7761419
+    description: SSRN
+preferred-citation:
+  type: article
+  title: "Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle"
+  authors:
+    - family-names: Raza
+      given-names: Shaina
+      affiliation: "Vector Institute for Artificial Intelligence"
+    - family-names: Ho
+      given-names: Jessee
+      affiliation: "Vector Institute for Artificial Intelligence"
+    - family-names: Radwan
+      given-names: Ahmed Y.
+      affiliation: "Vector Institute for Artificial Intelligence"
+    - family-names: Hafez
+      given-names: Mohamed
+      affiliation: "Vector Institute for Artificial Intelligence"
+  journal: "SSRN Electronic Journal"
+  year: 2026
+  month: 11
+  doi: 10.2139/ssrn.7761419
+  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419"
 license: MIT
 year: 2026
 keywords:
