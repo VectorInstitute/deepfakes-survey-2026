@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paper map · Deepfakes Survey</title>
+    <meta name="description" content="Interactive network of the works cited in the survey, connected by similarity, shared citations, and benchmarks.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://vectorinstitute.github.io/deepfakes-survey-2026/map.html">
+    <meta property="og:title" content="Paper map · Deepfakes Survey">
+    <meta property="og:description" content="Interactive network of the works cited in the survey, connected by similarity, shared citations, and benchmarks.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://vectorinstitute.github.io/deepfakes-survey-2026/map.html">
+    <meta property="og:image" content="https://vectorinstitute.github.io/deepfakes-survey-2026/assets/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="preload" href="assets/fonts/Karbon-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css?v=3820f211">
+    <script src="js/main.js?v=e1b22732" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" defer></script>
+    <script src="js/map.js?v=9c78e39c" defer></script>
+  </head>
+  <body class="pm-body">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header is-scrolled" data-header>
+      <nav class="nav shell" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Deepfakes survey home">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/logos/vector-black.webp" alt=""></span>
+          <span>Deepfakes Survey</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links" data-nav-links>
+          <a href="index.html#assumptions">Assumptions</a>
+          <a href="index.html#lifecycle">Lifecycle</a>
+          <a href="index.html#review">Review</a>
+          <a href="index.html#findings">Findings</a>
+          <a href="index.html#agenda">Agenda</a>
+          <a href="map.html" aria-current="page">Paper map</a>
+          <a href="index.html#citation">Citation</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="pm">
+      <section class="pm-panel" aria-label="Areas, topics and works">
+        <header class="pm-head">
+          <h1>Paper map</h1>
+          <p>Large dots are topics and small gray dots are the works cited in the survey. Each topic sits in the middle of its works, and lines join related works. Click any dot to trace its connections.</p>
+        </header>
+
+        <div class="pm-tools">
+          <input type="search" id="search" placeholder="Search title, author, or method" aria-label="Search works">
+          <details class="pm-more">
+            <summary>Filters</summary>
+            <div class="pm-filters">
+              <select id="f-area" aria-label="Area"><option value="">All areas</option></select>
+              <select id="f-year" aria-label="Year"><option value="">All years</option></select>
+              <select id="f-code" aria-label="Forensic assumption">
+                <option value="">All assumptions</option>
+                <optgroup label="Detectors that handle its failure"><option value="det:A1:M">Mitigates A1</option><option value="det:A2:M">Mitigates A2</option><option value="det:A3:M">Mitigates A3</option><option value="det:A4:M">Mitigates A4</option><option value="det:A5a:M">Mitigates A5a</option></optgroup>
+                <optgroup label="Detectors that rely on it"><option value="det:A1:D">Depends on A1</option><option value="det:A2:D">Depends on A2</option><option value="det:A3:D">Depends on A3</option><option value="det:A4:D">Depends on A4</option><option value="det:A5a:D">Depends on A5a</option><option value="det:A5b:D">Depends on A5b</option></optgroup>
+                <optgroup label="Benchmarks that can test it"><option value="ben:A1:C">Controls A1</option><option value="ben:A2:C">Controls A2</option><option value="ben:A3:C">Controls A3</option><option value="ben:A4:C">Controls A4</option><option value="ben:A5a:C">Controls A5a</option></optgroup>
+                <optgroup label="Generators that break it"><option value="gen:A1:fails">A1 does not hold</option><option value="gen:A5b:fails">A5b does not hold</option></optgroup>
+              </select>
+            </div>
+            <label class="pm-switch"><input type="checkbox" id="f-open"> <span>Only works with code or data</span></label>
+          </details>
+        </div>
+
+        <fieldset class="pm-links-key">
+          <legend>What counts as a connection</legend>
+          <label><input type="checkbox" data-kind="similar" checked><i class="similar"></i>works with similar abstracts</label>
+          <label><input type="checkbox" data-kind="cited" checked><i class="cited"></i>works the survey cites in the same sentence</label>
+          <label><input type="checkbox" data-kind="tested" checked><i class="tested"></i>detectors and the benchmarks they use</label>
+        </fieldset>
+
+        <div class="pm-results" id="results" aria-live="polite"></div>
+      </section>
+
+      <section class="pm-stage" id="map-stage" aria-label="Map">
+        <svg id="map" role="img" aria-label="Network of the works cited in the survey, connected by similarity, shared citations, and benchmarks"></svg>
+        <div class="pm-banner" id="banner" hidden></div>
+        <div class="pm-zoom">
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" id="zoom-fit" aria-label="Fit map">⤢</button>
+        </div>
+        <div class="pm-legend" id="map-legend"></div>
+        <div class="map-tip" id="map-tip" hidden></div>
+        <aside class="paper-card" id="paper-card" hidden></aside>
+      </section>
+    </main>
+  </body>
+</html>
