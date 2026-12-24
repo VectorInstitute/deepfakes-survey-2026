@@ -49,12 +49,11 @@ preferred-citation:
       given-names: Siddharth
       affiliation: "University of Oxford"
   journal: "SSRN Electronic Journal"
-  year: 2026
-  month: 11
+  year: 2027
   doi: 10.2139/ssrn.7761419
   url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419"
 license: MIT
-year: 2026
+year: 2027
 keywords:
   - deepfake
   - deepfake detection

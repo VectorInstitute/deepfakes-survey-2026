@@ -17,7 +17,7 @@
 
 <div align="center">
   <img src="docs/images/figure7-lifecycle.png" alt="Forensic evidence across four lifecycle stages: creation, platform processing, circulation, and review and response, with the assumptions that may fail at each stage" width="95%"/>
-  <p><em><strong>Figure 7.</strong> Forensic evidence across the social media lifecycle. Reposting can expose a clip to further processing. The codes identify forensic assumptions that may fail at each stage (§2.3). The three measures of spread before detection are defined in §5.2.</em></p>
+  <p><em><strong>Figure 7.</strong> Forensic evidence across the social media lifecycle. Reposting can expose a clip to further processing. The codes identify forensic assumptions that may fail at each stage (§2.2). The three measures of spread before detection are defined in §5.2.</em></p>
 </div>
 
 ---
@@ -37,7 +37,7 @@ The practical question is therefore not whether a detector separates real from f
 
 | | |
 |---|---|
-| **Corpus** | 212 works; 75% peer-reviewed; median publication year 2024 |
+| **Corpus** | 212 works; 75% peer-reviewed; median publication year 2024; 52% published in 2024 or later |
 | **References** | 255 cited works, all listed below |
 | **Search window** | January 2017 – August 2026 |
 | **Databases** | IEEE Xplore · ACM DL · SpringerLink · ScienceDirect · OpenReview · PMLR · AAAI DL · arXiv |
@@ -75,8 +75,8 @@ Detectors rely on assumptions about the evidence available to them. The survey g
 | **A5b** | Audio and video are **manipulated independently** | Mismatch between speech and mouth motion | Joint generation violates it by design; it holds only partly when audio guides lip movement |
 
 <div align="center">
-  <img src="docs/images/figure6-assumptions.png" alt="Six panels showing how assumptions A1, A2, A3, A4, A5a, and A5b can fail" width="80%"/>
-  <p><em><strong>Figure 6.</strong> Examples of how forensic assumptions can fail. A video-only detector can miss a cloned voice (A5a), while joint generation can preserve lip–speech synchrony (A5b). The spectra and waveforms are schematic.</em></p>
+  <img src="docs/images/figure5-assumptions.png" alt="Six panels showing how assumptions A1, A2, A3, A4, A5a, and A5b can fail" width="80%"/>
+  <p><em><strong>Figure 5.</strong> Examples of how forensic assumptions can fail. A video-only detector can miss a cloned voice (A5a), while joint generation can preserve lip–speech synchrony (A5b). The spectra and waveforms are schematic.</em></p>
 </div>
 
 > **Reading the A1–A5 labels.** They mean different things in different tables. **Generation methods** are rated only on `A1`, `A2`, and `A5b`: whether the assumption *holds* for their outputs. **Detectors** either *depend on* an assumption or *mitigate* its failure, and mitigation requires both a named design mechanism and an evaluation under the failure condition. For **benchmarks**, each factor is *controlled* (labeled and varied by design), *uncontrolled* (varies without labels), or *absent*. Appendix A of the paper gives the full coding criteria.
@@ -98,7 +98,7 @@ Detectors rely on assumptions about the evidence available to them. The survey g
   <br/>
   <img src="docs/images/figure3c-year-role.png" alt="Stacked bar chart of publications per year by primary role" width="47%"/>
   <img src="docs/images/figure3d-arms-race.png" alt="Line chart of cumulative generation versus detection effort" width="47%"/>
-  <p><em><strong>Figure 3.</strong> Overview of the reviewed corpus. (a) Creation and detection account for 76% of the corpus, compared with 13% for distribution, provenance, and remediation combined. (b) Publication sources by venue type; 75% of the corpus is peer-reviewed. (c) Publications per year by primary generation/detection role; the 2026 bar is partial (January–August). (d) Cumulative generation and detection coverage over time.</em></p>
+  <p><em><strong>Figure 3.</strong> Overview of the reviewed corpus. (a) Creation and detection account for 76% of the corpus, compared with 13% for distribution, provenance, and remediation combined. (b) Publication sources by venue type; 75% of the corpus is peer-reviewed. (c) Publications per year by primary generation/detection role; the 2026 bar is partial (January–August). (d) Cumulative generation and detection coverage over time. Stage and role labels follow the section in which each work is discussed.</em></p>
 </div>
 
 **Key trends:**
@@ -119,7 +119,7 @@ Detectors rely on assumptions about the evidence available to them. The survey g
 
 <div align="center">
   <img src="docs/images/figure2-prisma.png" alt="PRISMA-style screening diagram" width="70%"/>
-  <p><em><strong>Figure 2.</strong> Selection of the review corpus. Works added during the December 2026 revision are excluded from these counts.</em></p>
+  <p><em><strong>Figure 2.</strong> Selection of the review corpus. Figure 3 summarizes the 212 works that met the inclusion criteria.</em></p>
 </div>
 
 | Phase | Records | Excluded |
@@ -141,15 +141,15 @@ Detectors rely on assumptions about the evidence available to them. The survey g
 
 <div align="center">
   <img src="docs/images/figure1-taxonomy.png" alt="Tree linking six survey topics to their subtopics and representative works" width="85%"/>
-  <p><em><strong>Figure 1.</strong> Taxonomy of deepfake generation, detection, distribution, and evaluation. The counts refer to the 49 detectors and 23 benchmarks coded in the survey. Bracketed numbers refer to the paper's bibliography.</em></p>
+  <p><em><strong>Figure 1.</strong> Taxonomy of deepfake generation, detection, distribution, and evaluation. Section numbers mark the main branches. The counts refer to the 49 detectors and 23 benchmarks coded in the survey. Bracketed numbers refer to the paper's bibliography.</em></p>
 </div>
 
 <table>
 <tr><th align="left" width="26%">Section</th><th align="left">Contents</th></tr>
 <tr><td><strong>§2 Background &amp; Forensic Foundations</strong></td><td>
 <strong>2.1 Deepfake video pipeline</strong>: acquisition → preprocessing → generation → post-processing → dissemination; every stage adds, alters, or suppresses forensic traces<br/>
-<strong>2.2 Generative paradigms</strong>: autoencoder; GAN; latent and video diffusion; video foundation models; joint audio-video; 3D-aware; neural speech<br/>
-<strong>2.3 Forensic signals &amp; assumptions A1–A5</strong>: boundary artifacts, stable fingerprints, distribution alignment, signal survival, single-modality sufficiency (A5a), independent audio and video (A5b)
+<strong>2.2 Forensic signals &amp; assumptions A1–A5</strong>: boundary artifacts, stable fingerprints, distribution alignment, signal survival, single-modality sufficiency (A5a), independent audio and video (A5b)<br/>
+<strong>2.3 Generative paradigms</strong>: autoencoder; GAN; latent and video diffusion; video foundation models; joint audio-video; 3D-aware; neural speech
 </td></tr>
 <tr><td><strong>§3 Taxonomy of Deepfake Generation &amp; Manipulation</strong></td><td>
 <strong>3.1 Identity-centric</strong>: <em>A1 holds for composited faces, fails for full portraits</em><br/>
@@ -210,11 +210,11 @@ The data cost of a convincing target has collapsed. Traditional face-swap system
 ## 🧬 Generative paradigms and the evidence they leave
 
 <details>
-<summary>Figure 5 timeline and Table 10 with the A1, A2, and A5b status of each paradigm</summary>
+<summary>Figure 6 timeline and Table 10 with the A1, A2, and A5b status of each paradigm</summary>
 
 <div align="center">
-  <img src="docs/images/figure5-timeline.png" alt="Timeline of generation methods from autoencoder face swaps in 2017 to joint audio-video generation in 2025-26, with the status of A1, A2, and A5b" width="95%"/>
-  <p><em><strong>Figure 5.</strong> Deepfake generation methods by approximate period of prominence. The symbols show whether A1, A2, and A5b hold for visual and joint audio–video methods. The generation method alone cannot establish train–test similarity (A3), signal survival after processing (A4), or whether one modality suffices for detection (A5a). Speech examples indicate timing only. Bracketed numbers refer to the paper's bibliography.</em></p>
+  <img src="docs/images/figure6-timeline.png" alt="Timeline of generation methods from autoencoder face swaps in 2017 to joint audio-video generation in 2025-26, with the status of A1, A2, and A5b" width="95%"/>
+  <p><em><strong>Figure 6.</strong> Deepfake generation methods by approximate period of prominence. The symbols show whether A1, A2, and A5b hold for visual and joint audio–video methods (§2.2, Tables 2 and 10). The generation method alone cannot establish train–test similarity (A3), signal survival after processing (A4), or whether one modality suffices for detection (A5a). Speech examples indicate timing only. Bracketed numbers refer to the paper's bibliography.</em></p>
 </div>
 
 Table 10 of the survey (Appendix B). ● the assumption generally holds · ◐ partly holds · ○ generally does not hold. **Level** summarizes which assumptions hold and does not measure detector accuracy: *High* means all three generally hold, *Mod.* means `A1` holds at least partly and at least one assumption holds only partly, and *Low* means `A1` does not hold.
@@ -270,7 +270,7 @@ Table 5 of the survey. Paired tests isolate processing effects when both content
 <details>
 <summary>The six assumption-level findings</summary>
 
-F1–F4 and F6 describe convenience samples of **49 detectors** (Table 3) and **23 benchmarks** (Table 6), so the counts are not estimates for the whole field. F5 draws on the distribution studies in §5.
+F1–F4 and F6 describe convenience samples of **49 detectors** (Table 3) and **23 benchmarks** (Table 6), so the counts are not estimates for the whole field. F5 draws on the distribution studies in §5. Two language models coded the samples independently, with inter-model agreement of κ = 0.86 for detectors and κ = 0.84 for benchmarks, and human reviewers verified the final codes (Appendix A).
 
 **F1. Few detectors address both distribution shift and signal degradation.** Of the 49 detectors, **32** include a mechanism for handling distribution shift (`A3`) and evaluate it across datasets or domains. Only **four** meet both the design and evaluation criteria for preserving performance after processing (`A4`), and only **three** do both (ID-Reveal, LipForensics, and LAA-Net). Across the full sample, **45** detectors depend on forensic signals surviving processing. None of the six reasoning-based or agentic detectors meets both `A4` criteria.
 
@@ -294,7 +294,7 @@ F1–F4 and F6 describe convenience samples of **49 detectors** (Table 3) and **
 
 All **255 references cited by the survey**, organized by the role each plays in the argument. Groups follow the paper's own tables: generation groups mirror Table 2, detection families mirror Table 3, and benchmarks mirror Table 6. Entries are ordered newest-first within a subsection, and blockquotes give the assumption note the survey attaches to that group.
 
-> Corpus size and reference count differ: the survey reviews 212 works and cites 255 references. Works added during the December 2026 revision are cited but excluded from the corpus statistics.
+> Corpus size and reference count differ: the survey reviews 212 works and cites 255 references. The other cited works provide background and context and are excluded from the corpus statistics.
 
 > `code` links go to official repositories from the authors. `data` links go to the official download or request page. Some datasets need an access form.
 
@@ -1339,8 +1339,8 @@ At a fixed false-positive rate, do detectors with similar accuracy on individual
 
 1. **Search.** Restricting the search to selected databases and English-language studies risks selection bias, and publication bias may leave negative results underrepresented.
 2. **Citation threshold.** The 20-citation threshold for non-peer-reviewed work may exclude recent preprints. It was waived for post-2024 generators, detectors, benchmarks, and evaluations without a peer-reviewed counterpart.
-3. **Scope.** Image-only and audio-only studies are included where they inform video analysis. The distribution analysis covers public platforms and may miss circulation in private messages and closed groups.
-4. **AI-assisted coding.** Two language models coded the detectors and benchmarks independently, and they may share systematic errors. Agreement was κ = 0.86 for detectors and κ = 0.84 for benchmarks on the original paired decisions. Human reviewers verified the final codes without independently recoding the studies, so agreement between human coders remains unknown.
+3. **Scope.** The distribution analysis covers public platforms and may miss circulation in private messages and closed groups.
+4. **AI-assisted pipeline.** The AI-assisted pipeline for gathering and screening papers may share systematic errors. Human reviewers verified the final codes (Appendix A).
 5. **Samples.** The detector and benchmark counts describe convenience samples and cannot establish field-wide frequencies.
 
 </details>
@@ -1366,15 +1366,14 @@ This is a living repository that will be updated as the field evolves. See [CONT
 If you find this survey useful in your research, please cite:
 
 ```bibtex
-@article{raza2026deepfakes,
+@article{raza2027deepfakes,
   title     = {Deepfakes in the Foundation-Model Era: A Survey of
                Forensics, Generation and Distribution Across
                Social Media Lifecycle},
   author    = {Raza, Shaina and Ho, Jessee and Radwan, Ahmed Y.
                and Hafez, Mohamed and Arora, Siddharth},
   journal   = {SSRN Electronic Journal},
-  year      = {2026},
-  month     = {November},
+  year      = {2027},
   doi       = {10.2139/ssrn.7761419},
   url       = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419}
 }
