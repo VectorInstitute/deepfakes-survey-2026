@@ -17,7 +17,7 @@
 ## Contents
 
 - **The survey:** [Overview](#-overview) · [What it covers](#what-the-survey-covers) · [Five assumptions](#-the-five-forensic-assumptions) · [Evidence gap](#-the-evidence-gap) · [Screening](#-literature-screening) · [Structure](#️-survey-structure) · [Attack pipeline](#️-the-deepfake-attack-pipeline) · [Generative paradigms](#-generative-paradigms-and-the-evidence-they-leave) · [Platforms](#-what-platforms-do-to-the-evidence) · [Findings](#-findings-f1f6)
-- **Papers, code, and data:** [Foundations](#1-foundations--forensic-context) (23) · [Generation](#2-generation--taxonomy-of-generative-deepfakes) (82) · [Detection](#3-detection-localization--attribution) (64) · [Social media lifecycle](#4-the-social-media-lifecycle) (45) · [Datasets and benchmarks](#5-datasets--benchmarks) (29) · [Related surveys](#6-related-surveys) (16)
+- **Papers, code, and data:** [Foundations](#1-foundations--forensic-context) (23) · [Generation](#2-generation--taxonomy-of-generative-deepfakes) (82) · [Detection](#3-detection-localization--attribution) (64) · [Social media lifecycle](#4-the-social-media-lifecycle) (45) · [Datasets and benchmarks](#5-datasets--benchmarks) (29) · [Related surveys](#6-related-surveys) (16) · [Coded data](data/)
 - **Using it:** [Implications](#-what-follows-from-this-81) · [Open questions](#-open-questions-82) · [Evaluation protocol](#-recommended-evaluation-protocol-63-83) · [Limitations](#️-scope-and-limitations-84) · [Contributing](#-contributing) · [Citation](#-citation)
 
 ## 🌟 Overview
@@ -76,6 +76,8 @@ Detectors rely on assumptions about the evidence available to them. The survey g
 </div>
 
 > **Reading the A1–A5 labels.** They mean different things in different tables. **Generation methods** are rated only on `A1`, `A2`, and `A5b`: whether the assumption *holds* for their outputs. **Detectors** either *depend on* an assumption or *mitigate* its failure, and mitigation requires both a named design mechanism and an evaluation under the failure condition. For **benchmarks**, each factor is *controlled* (labeled and varied by design), *uncontrolled* (varies without labels), or *absent*. Appendix A of the paper gives the full coding criteria.
+>
+> 📂 **Coded data:** the final, human-verified codes for all 49 detectors and 23 benchmarks are in [`data/`](data/), with the [codebook](data/CODEBOOK.md).
 
 **How the assumptions relate across the taxonomy.** `A1` weakens as manipulation expands from localized edits to full-frame generation. `A2` remains relevant, but later editing stages can obscure earlier fingerprints. `A5b` fails when one model generates audio and video together. `A3`, `A4`, and `A5a` are not properties of a generation method. They depend on what a detector was trained on, what the media has been through since, and which evidence the detector uses, which is why the lifecycle in §5 is part of the same problem.
 
