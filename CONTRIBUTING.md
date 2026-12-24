@@ -25,7 +25,7 @@ Please also:
    | `A5a` | Signal-level evidence from one modality is sufficient |
    | `A5b` | Audio and video are manipulated independently |
 
-4. **Prefer a stable link** — DOI, arXiv abstract page, or the official proceedings page. Avoid links to personal mirrors or PDFs that may move.
+4. **Prefer a stable link**: DOI, arXiv abstract page, or the official proceedings page. Avoid links to personal mirrors or PDFs that may move.
 
 ## Adding a dataset
 
@@ -52,10 +52,10 @@ Open an issue for:
 
 ## Website
 
-The project page lives in [`docs/`](docs/) and is served by GitHub Pages. It is plain HTML, CSS, and JavaScript with no build step — edit the files and open `docs/index.html` in a browser to preview.
+The project page lives in [`docs/`](docs/) and is served by GitHub Pages. It is plain HTML, CSS, and JavaScript with no build step. Edit the files and open `docs/index.html` in a browser to preview.
 
 Figures in `docs/images/` are exported from the paper. If a figure changes in the paper, regenerate the corresponding PNG rather than editing the image by hand.
 
 ## Scope
 
-The survey is **video-centric**. Image-only and audio-only work is included where it directly informs audio-video analysis. Contributions well outside that scope may be declined with thanks — please open an issue first if you are unsure.
+The survey is **video-centric**. Image-only and audio-only work is included where it directly informs audio-video analysis. Contributions well outside that scope may be declined with thanks, so please open an issue first if you are unsure.

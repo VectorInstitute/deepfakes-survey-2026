@@ -1,23 +1,31 @@
-# Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle
+<h1 align="center">Deepfakes in the Foundation-Model Era</h1>
+<h3 align="center">A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle</h3>
 
-[![SSRN](https://img.shields.io/badge/SSRN-7761419-b31b1b)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419)
-[![Project Page](https://img.shields.io/badge/Project-Website-brightgreen)](https://vectorinstitute.github.io/deepfakes-survey-2026/)
-[![Corpus](https://img.shields.io/badge/Corpus-212%20works-blue)](#-the-evidence-gap)
-[![References](https://img.shields.io/badge/References-255-blue)](#-papers-by-category)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
+<p align="center">
+  <b>Shaina Raza</b><sup>1</sup> · <b>Jessee Ho</b><sup>1</sup> · <b>Ahmed Y. Radwan</b><sup>1</sup> · <b>Mohamed Hafez</b><sup>1</sup> · <b>Siddharth Arora</b><sup>2</sup><br>
+  <sup>1</sup>Vector Institute &nbsp; <sup>2</sup>University of Oxford
+</p>
 
----
+<p align="center">
+  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419"><img src="https://img.shields.io/badge/SSRN-7761419-b31b1b" alt="SSRN preprint"></a>
+  <a href="https://vectorinstitute.github.io/deepfakes-survey-2026/"><img src="https://img.shields.io/badge/Website-project%20page-2E3D4F" alt="Project website"></a>
+  <a href="https://vectorinstitute.github.io/deepfakes-survey-2026/map.html"><img src="https://img.shields.io/badge/Paper%20map-explore-4b35a3" alt="Paper map"></a>
+  <a href="#-the-evidence-gap"><img src="https://img.shields.io/badge/Corpus-212%20works-blue" alt="Corpus: 212 works"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT license"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="Pull requests welcome"></a>
+</p>
 
 <div align="center">
   <img src="docs/images/figure7-lifecycle.png" alt="Forensic evidence across four lifecycle stages: creation, platform processing, circulation, and review and response, with the assumptions that may fail at each stage" width="95%"/>
   <p><em><strong>Figure 7.</strong> Forensic evidence across the social media lifecycle. Reposting can expose a clip to further processing. The codes identify forensic assumptions that may fail at each stage (§2.3). The three measures of spread before detection are defined in §5.2.</em></p>
 </div>
 
+---
+
 ## Contents
 
 - **The survey:** [Overview](#-overview) · [What it covers](#what-the-survey-covers) · [Five assumptions](#-the-five-forensic-assumptions) · [Evidence gap](#-the-evidence-gap) · [Screening](#-literature-screening) · [Structure](#️-survey-structure) · [Attack pipeline](#️-the-deepfake-attack-pipeline) · [Generative paradigms](#-generative-paradigms-and-the-evidence-they-leave) · [Platforms](#-what-platforms-do-to-the-evidence) · [Findings](#-findings-f1f6)
-- **Papers, code, and data:** [Foundations](#1-foundations--forensic-context) (23) · [Generation](#2-generation--taxonomy-of-generative-deepfakes) (82) · [Detection](#3-detection-localization--attribution) (64) · [Social media lifecycle](#4-the-social-media-lifecycle) (45) · [Datasets and benchmarks](#5-datasets--benchmarks) (29) · [Related surveys](#6-related-surveys) (16) · [Coded data](data/)
+- **Papers, code, and data:** [Foundations](#1-foundations--forensic-context) (23) · [Generation](#2-generation-taxonomy-of-generative-deepfakes) (82) · [Detection](#3-detection-localization--attribution) (64) · [Social media lifecycle](#4-the-social-media-lifecycle) (45) · [Datasets and benchmarks](#5-datasets--benchmarks) (29) · [Related surveys](#6-related-surveys) (16) · [Coded data](data/)
 - **Using it:** [Implications](#-what-follows-from-this-81) · [Open questions](#-open-questions-82) · [Evaluation protocol](#-recommended-evaluation-protocol-63-83) · [Limitations](#️-scope-and-limitations-84) · [Contributing](#-contributing) · [Citation](#-citation)
 
 ## 🌟 Overview
@@ -27,13 +35,9 @@ Companion repository for our survey on **real-world deepfake detection**. Deepfa
 
 The practical question is therefore not whether a detector separates real from fake under laboratory conditions, but **whether the evidence it depends on still exists at the moment a decision has to be made**.
 
-**Authors:** Shaina Raza¹, Jessee Ho¹, Ahmed Y. Radwan¹, Mohamed Hafez¹
-
-¹Vector Institute for Artificial Intelligence
-
 | | |
 |---|---|
-| **Corpus** | 212 works; 74% peer-reviewed; median publication year 2024 |
+| **Corpus** | 212 works; 75% peer-reviewed; median publication year 2024 |
 | **References** | 255 cited works, all listed below |
 | **Search window** | January 2017 – August 2026 |
 | **Databases** | IEEE Xplore · ACM DL · SpringerLink · ScienceDirect · OpenReview · PMLR · AAAI DL · arXiv |
@@ -44,26 +48,26 @@ The practical question is therefore not whether a detector separates real from f
 ## What the survey covers
 
 
-A deepfake is not simply a video to classify. It passes through a lifecycle of creation, upload, platform processing, recommendation, viewing, reporting, review, and eventual removal, labelling, or continued spread. Media transformations within that lifecycle — compression, re-encoding, cropping, reposting — weaken or alter the very forensic traces that detectors rely on.
+A deepfake is not simply a video to classify. It passes through a lifecycle of creation, upload, platform processing, recommendation, viewing, reporting, review, and eventual removal, labelling, or continued spread. Media transformations within that lifecycle (compression, re-encoding, cropping, reposting) weaken or alter the very forensic traces that detectors rely on.
 
 The survey treats the whole chain as one problem:
 
-- **Generation** (§3) — an evidence-based taxonomy linking manipulation types to the forensic traces they leave
-- **Detection** (§4) — signal-driven, learning-based, reasoning-based, agentic, and adversarially robust methods
-- **Distribution** (§5.1–5.2) — platform processing and algorithmic propagation as transformations *on evidence*
-- **Provenance** (§5.3) — content credentials and watermarking, and where each one fails
-- **Remediation** (§5.4) — disclosure and takedown regulation, and what it inherits from upstream failures
+- **Generation** (§3): an evidence-based taxonomy linking manipulation types to the forensic traces they leave
+- **Detection** (§4): signal-driven, learning-based, reasoning-based, agentic, and adversarially robust methods
+- **Distribution** (§5.1–5.2): platform processing and algorithmic propagation as transformations *on evidence*
+- **Provenance** (§5.3): content credentials and watermarking, and where each one fails
+- **Remediation** (§5.4): disclosure and takedown regulation, and what it inherits from upstream failures
 
 ---
 
 ## 🔑 The Five Forensic Assumptions
 
 
-Detectors rely on assumptions about the evidence available to them. The survey groups these expectations into five assumptions, **A1–A5**, which form its analytical spine. `A5` has two parts: whether one modality is enough (`A5a`) and whether audio and video were manipulated independently (`A5b`). Every section states which assumptions the methods it reviews depend on — and which ones fail.
+Detectors rely on assumptions about the evidence available to them. The survey groups these expectations into five assumptions, **A1–A5**, which form its analytical spine. `A5` has two parts: whether one modality is enough (`A5a`) and whether audio and video were manipulated independently (`A5b`). Every section states which assumptions the methods it reviews depend on and which ones fail.
 
 | | Assumption | What it buys a detector | When it fails |
 |:---:|---|---|---|
-| **A1** | A manipulated region leaves a **boundary** | Compositing seams; texture, resolution, colour and compression differences at the edit border | Fully synthetic video — every pixel is generated, so there is nothing to composite against |
+| **A1** | A manipulated region leaves a **boundary** | Compositing seams; texture, resolution, colour and compression differences at the edit border | Fully synthetic video: every pixel is generated, so there is nothing to composite against |
 | **A2** | A generator leaves a **stable fingerprint** | Upsampling and frequency-domain traces that support detection or attribution | Patterns change across models, versions, fine-tuning methods, and post-processing |
 | **A3** | Test videos **resemble the training data** | Discriminative power on the manipulation types seen during training | Deployment brings new generators, manipulation methods, identities, scenes, or recording conditions |
 | **A4** | Forensic signals **survive processing** | Low-level evidence that is still measurable at decision time | Social-media video is resized, filtered, compressed, or re-encoded several times |
@@ -93,15 +97,15 @@ Detectors rely on assumptions about the evidence available to them. The survey g
   <img src="docs/images/figure3b-venues.png" alt="Bar chart of publication sources by venue" width="47%"/>
   <br/>
   <img src="docs/images/figure3c-year-role.png" alt="Stacked bar chart of publications per year by primary role" width="47%"/>
-  <img src="docs/images/figure3d-arms-race.png" alt="Line chart of cumulative generation versus detection effort" width="37%"/>
-  <p><em><strong>Figure 3.</strong> Overview of the reviewed corpus. (a) Creation and detection account for 75% of the corpus, compared with 12% for distribution, provenance, and remediation combined. (b) Publication sources by venue type; 74% of the corpus is peer-reviewed. (c) Publications per year by primary generation/detection role; the 2026 bar is partial (January–August). (d) Cumulative generation and detection coverage over time.</em></p>
+  <img src="docs/images/figure3d-arms-race.png" alt="Line chart of cumulative generation versus detection effort" width="47%"/>
+  <p><em><strong>Figure 3.</strong> Overview of the reviewed corpus. (a) Creation and detection account for 76% of the corpus, compared with 13% for distribution, provenance, and remediation combined. (b) Publication sources by venue type; 75% of the corpus is peer-reviewed. (c) Publications per year by primary generation/detection role; the 2026 bar is partial (January–August). (d) Cumulative generation and detection coverage over time.</em></p>
 </div>
 
 **Key trends:**
 
-- **Coverage imbalance** — Creation and detection account for **75%** of the corpus, while distribution, provenance, and remediation together account for **12%**. The stages that determine what evidence survives to a detector are among the least studied.
-- **Benchmarks do not transfer** — Deepfake-Eval-2024 collects approximately 45 hours of video from 88 web sources and reports an average **50% AUC reduction** for evaluated open-source video detectors relative to their original benchmarks.
-- **Prevalence dominates deployment** — At 0.1% synthetic-media prevalence, a detector with TPR = 0.90 and FPR = 0.01 reaches only about **8.3% precision**. Threshold-independent AUC hides this entirely.
+- **Coverage imbalance**: Creation and detection account for **76%** of the corpus, while distribution, provenance, and remediation together account for **13%**. The stages that determine what evidence survives to a detector are among the least studied.
+- **Benchmarks do not transfer**: Deepfake-Eval-2024 collects approximately 45 hours of video from 88 web sources and reports an average **50% AUC reduction** for evaluated open-source video detectors relative to their original benchmarks.
+- **Prevalence dominates deployment**: At 0.1% synthetic-media prevalence, a detector with TPR = 0.90 and FPR = 0.01 reaches only about **8.3% precision**. Threshold-independent AUC hides this entirely.
 
 </details>
 
@@ -123,7 +127,7 @@ Detectors rely on assumptions about the evidence available to them. The survey g
 | Identified through database search and supplementary sources | 1,247 | 203 duplicates removed |
 | Screened by title & abstract | 1,044 | 614 excluded as irrelevant |
 | Full-text articles assessed for eligibility | 430 | 218 excluded after full-text review |
-| **Works included in survey** | **212** | — |
+| **Works included in survey** | **212** | |
 
 </details>
 
@@ -143,34 +147,34 @@ Detectors rely on assumptions about the evidence available to them. The survey g
 <table>
 <tr><th align="left" width="26%">Section</th><th align="left">Contents</th></tr>
 <tr><td><strong>§2 Background &amp; Forensic Foundations</strong></td><td>
-<strong>2.1 Deepfake video pipeline</strong> — acquisition → preprocessing → generation → post-processing → dissemination; every stage adds, alters, or suppresses forensic traces<br/>
-<strong>2.2 Generative paradigms</strong> — autoencoder; GAN; latent and video diffusion; video foundation models; joint audio-video; 3D-aware; neural speech<br/>
-<strong>2.3 Forensic signals &amp; assumptions A1–A5</strong> — boundary artifacts, stable fingerprints, distribution alignment, signal survival, single-modality sufficiency (A5a), independent audio and video (A5b)
+<strong>2.1 Deepfake video pipeline</strong>: acquisition → preprocessing → generation → post-processing → dissemination; every stage adds, alters, or suppresses forensic traces<br/>
+<strong>2.2 Generative paradigms</strong>: autoencoder; GAN; latent and video diffusion; video foundation models; joint audio-video; 3D-aware; neural speech<br/>
+<strong>2.3 Forensic signals &amp; assumptions A1–A5</strong>: boundary artifacts, stable fingerprints, distribution alignment, signal survival, single-modality sufficiency (A5a), independent audio and video (A5b)
 </td></tr>
 <tr><td><strong>§3 Taxonomy of Deepfake Generation &amp; Manipulation</strong></td><td>
-<strong>3.1 Identity-centric</strong> — <em>A1 holds for composited faces, fails for full portraits</em><br/>
-<strong>3.2 Body-centric</strong> — <em>A1 holds only when composited into an authentic scene</em><br/>
-<strong>3.3 Audio-centric</strong> — <em>A2 is central; audio-only edits expose the limits of A5a</em><br/>
-<strong>3.4 Scene-centric</strong> — <em>A1 fails for fully generated scenes</em><br/>
-<strong>3.5 Hybrid &amp; multimodal</strong> — <em>A5b fails under joint generation; A2 is obscured by multi-stage editing</em><br/>
-<strong>3.6 Cross-cutting temporal &amp; partial</strong> — a short interval or small region is altered<br/>
-<strong>3.7 Forensics mapping</strong> — generation methods against A1, A2, and A5b (Table 2)
+<strong>3.1 Identity-centric</strong>: <em>A1 holds for composited faces, fails for full portraits</em><br/>
+<strong>3.2 Body-centric</strong>: <em>A1 holds only when composited into an authentic scene</em><br/>
+<strong>3.3 Audio-centric</strong>: <em>A2 is central; audio-only edits expose the limits of A5a</em><br/>
+<strong>3.4 Scene-centric</strong>: <em>A1 fails for fully generated scenes</em><br/>
+<strong>3.5 Hybrid &amp; multimodal</strong>: <em>A5b fails under joint generation; A2 is obscured by multi-stage editing</em><br/>
+<strong>3.6 Cross-cutting temporal &amp; partial</strong>: a short interval or small region is altered<br/>
+<strong>3.7 Forensics mapping</strong>: generation methods against A1, A2, and A5b (Table 2)
 </td></tr>
 <tr><td><strong>§4 Detection, Localization &amp; Attribution</strong></td><td>
-<strong>4.1 Problem formulation</strong> — binary, fine-grained, localization, attribution, calibration<br/>
-<strong>4.2 Signal-driven forensics</strong> — <em>A1, A2, A4, A5b</em><br/>
-<strong>4.3 Learning-based architectures</strong> — <em>A3 dominant</em><br/>
-<strong>4.4 Generalization &amp; adaptation</strong> — <em>A3 cannot be removed</em><br/>
-<strong>4.5 Reasoning-based &amp; agentic detection</strong> — <em>adds evidence beyond A5a</em><br/>
-<strong>4.6 Adversarial robustness &amp; evasion</strong> — <em>A2 and A3 are attackable</em><br/>
-<strong>4.7 Forensics mapping</strong> — 49 detectors against A1–A5b (Table 3)<br/>
-<strong>4.8 Comparability of reported results</strong> — detectors grouped by evaluation setting (Table 4)
+<strong>4.1 Problem formulation</strong>: binary, fine-grained, localization, attribution, calibration<br/>
+<strong>4.2 Signal-driven forensics</strong>: <em>A1, A2, A4, A5b</em><br/>
+<strong>4.3 Learning-based architectures</strong>: <em>A3 dominant</em><br/>
+<strong>4.4 Generalization &amp; adaptation</strong>: <em>A3 cannot be removed</em><br/>
+<strong>4.5 Reasoning-based &amp; agentic detection</strong>: <em>adds evidence beyond A5a</em><br/>
+<strong>4.6 Adversarial robustness &amp; evasion</strong>: <em>A2 and A3 are attackable</em><br/>
+<strong>4.7 Forensics mapping</strong>: 49 detectors against A1–A5b (Table 3)<br/>
+<strong>4.8 Comparability of reported results</strong>: detectors grouped by evaluation setting (Table 4)
 </td></tr>
 <tr><td><strong>§5 Social Media Lifecycle</strong></td><td>
-<strong>5.1 Platform upload &amp; forensic transformation</strong> — <em>A1, A2, A4</em><br/>
-<strong>5.2 Algorithmic propagation &amp; cross-platform reposting</strong> — <em>A3, A5a</em><br/>
-<strong>5.3 Provenance &amp; content authenticity</strong> — <em>A4, and A2 for keyed recovery</em><br/>
-<strong>5.4 Platform governance &amp; remediation</strong> — <em>disclosure, takedown, labels, and human review</em>
+<strong>5.1 Platform upload &amp; forensic transformation</strong>: <em>A1, A2, A4</em><br/>
+<strong>5.2 Algorithmic propagation &amp; cross-platform reposting</strong>: <em>A3, A5a</em><br/>
+<strong>5.3 Provenance &amp; content authenticity</strong>: <em>A4, and A2 for keyed recovery</em><br/>
+<strong>5.4 Platform governance &amp; remediation</strong>: <em>disclosure, takedown, labels, and human review</em>
 </td></tr>
 <tr><td><strong>§6 Datasets &amp; Evaluation</strong></td><td>
 <strong>6.1 Benchmark evolution</strong> · <strong>6.2 Evaluation tasks &amp; metrics</strong> · <strong>6.3 Recommended protocol &amp; assumption reporting</strong>
@@ -376,7 +380,7 @@ Section 2 of the survey: the five-stage attack pipeline, the generative paradigm
 
 ---
 
-## 2. Generation — Taxonomy of Generative Deepfakes
+## 2. Generation: Taxonomy of Generative Deepfakes
 
 Section 3, organized by manipulation target, because the target determines what forensic evidence remains available. Groups follow Table 2.
 
@@ -774,7 +778,7 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 <details>
 <summary><strong>CNN-based detection</strong> &nbsp;<sub>11 entries</sub></summary>
 
-> `A3` dominant — performance stays sensitive to differences between training and deployment distributions.
+> `A3` dominant: performance stays sensitive to differences between training and deployment distributions.
 
 **2024**
 
@@ -924,7 +928,7 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 <details>
 <summary><strong>Generalization & adaptation</strong> &nbsp;<sub>2 entries</sub></summary>
 
-> `A3` cannot be removed, only broadened — these strategies cannot guarantee coverage of future generators.
+> `A3` cannot be removed, only broadened: these strategies cannot guarantee coverage of future generators.
 
 **2022**
 
@@ -965,7 +969,7 @@ Section 5: what happens to forensic evidence after content enters social media.
 <details>
 <summary><strong>Distribution I: Platform Upload and Forensic Transformation</strong> &nbsp;<sub>5 entries</sub></summary>
 
-> `A1`, `A2`, `A4` — transcoding, resizing, and re-encoding suppress generation traces and add platform artifacts of their own.
+> `A1`, `A2`, `A4`: transcoding, resizing, and re-encoding suppress generation traces and add platform artifacts of their own.
 
 **2026**
 
@@ -1304,12 +1308,12 @@ At a fixed false-positive rate, do detectors with similar accuracy on individual
 
 **Protocol (§6.3)**
 
-1. **Baseline and transfer** — compare an in-domain baseline with results on unseen datasets or generators.
-2. **Reporting** — state training data, splits, sampling, compression, and thresholds.
-3. **Platform transformations** — test robustness to resizing, cropping, re-encoding, and added noise.
-4. **Low prevalence** — where fakes are rare, supplement AUC with the true-positive rate at a fixed low false-positive rate and a calibration measure.
-5. **One modality (`A5a`)** — compare authentic clips with matched variants in which only the audio, only the video, or both streams change.
-6. **Independence (`A5b`)** — label cascaded, audio-conditioned, video-conditioned, and joint generation separately, because two synthetic streams can result from separate edits.
+1. **Baseline and transfer**: compare an in-domain baseline with results on unseen datasets or generators.
+2. **Reporting**: state training data, splits, sampling, compression, and thresholds.
+3. **Platform transformations**: test robustness to resizing, cropping, re-encoding, and added noise.
+4. **Low prevalence**: where fakes are rare, supplement AUC with the true-positive rate at a fixed low false-positive rate and a calibration measure.
+5. **One modality (`A5a`)**: compare authentic clips with matched variants in which only the audio, only the video, or both streams change.
+6. **Independence (`A5b`)**: label cascaded, audio-conditioned, video-conditioned, and joint generation separately, because two synthetic streams can result from separate edits.
 
 **Agenda (§8.3, Table 7)**
 
@@ -1349,10 +1353,10 @@ At a fixed false-positive rate, do detectors with similar accuracy on individual
 
 This is a living repository that will be updated as the field evolves. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
-- 📝 **Add papers** — open a PR using the format `- [Year] **Title** *Authors* [[paper](link)] [[code](link)] [[data](link)]`
-- 💡 **Report issues** — missing categories, broken links, or mischaracterized methods
-- 📊 **Suggest improvements** — better organization, additional categories, or corrections to the A1–A5 mapping
-- 🔬 **Share implementations** — let us know if you are implementing or extending the framework
+- 📝 **Add papers**: open a PR using the format `- [Year] **Title** *Authors* [[paper](link)] [[code](link)] [[data](link)]`
+- 💡 **Report issues**: missing categories, broken links, or mischaracterized methods
+- 📊 **Suggest improvements**: better organization, additional categories, or corrections to the A1–A5 mapping
+- 🔬 **Share implementations**: let us know if you are implementing or extending the framework
 
 ---
 
@@ -1366,8 +1370,8 @@ If you find this survey useful in your research, please cite:
   title     = {Deepfakes in the Foundation-Model Era: A Survey of
                Forensics, Generation and Distribution Across
                Social Media Lifecycle},
-  author    = {Raza, Shaina and Ho, Jessee and Radwan, Ahmed Y. and
-               Hafez, Mohamed},
+  author    = {Raza, Shaina and Ho, Jessee and Radwan, Ahmed Y.
+               and Hafez, Mohamed and Arora, Siddharth},
   journal   = {SSRN Electronic Journal},
   year      = {2026},
   month     = {November},
@@ -1397,7 +1401,7 @@ Resources used in preparing this research were provided, in part, by the Provinc
 ## 📋 License
 
 
-MIT License — see [LICENSE](LICENSE) for details.
+MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 

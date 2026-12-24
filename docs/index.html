@@ -1,301 +1,378 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A survey of 212 works on generative audio-video deepfakes across creation, platform distribution, detection, provenance, and remediation, organized around five forensic assumptions.">
-  <meta name="theme-color" content="#1e293b">
-  <title>Deepfakes in the Foundation-Model Era</title>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Deepfakes in the Foundation-Model Era</title>
+    <meta name="description" content="A survey of 212 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://vectorinstitute.github.io/deepfakes-survey-2026/">
+    <meta property="og:title" content="Deepfakes in the Foundation-Model Era">
+    <meta property="og:description" content="A survey of 212 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://vectorinstitute.github.io/deepfakes-survey-2026/">
+    <meta property="og:image" content="https://vectorinstitute.github.io/deepfakes-survey-2026/assets/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="citation_title" content="Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle">
+    <meta name="citation_author" content="Raza, Shaina">
+    <meta name="citation_author" content="Ho, Jessee">
+    <meta name="citation_author" content="Radwan, Ahmed Y.">
+    <meta name="citation_author" content="Hafez, Mohamed">
+    <meta name="citation_author" content="Arora, Siddharth">
+    <meta name="citation_publication_date" content="2026/11">
+    <meta name="citation_journal_title" content="SSRN Electronic Journal">
+    <meta name="citation_doi" content="10.2139/ssrn.7761419">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle",
+  "description": "A survey of 212 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.",
+  "datePublished": "2026-11",
+  "url": "https://vectorinstitute.github.io/deepfakes-survey-2026/",
+  "sameAs": "https://doi.org/10.2139/ssrn.7761419",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Shaina Raza",
+      "affiliation": "Vector Institute",
+      "url": "https://orcid.org/0000-0003-1061-5845"
+    },
+    {
+      "@type": "Person",
+      "name": "Jessee Ho",
+      "affiliation": "Vector Institute",
+      "url": "https://orcid.org/0009-0005-0409-4854"
+    },
+    {
+      "@type": "Person",
+      "name": "Ahmed Y. Radwan",
+      "affiliation": "Vector Institute",
+      "url": "https://orcid.org/0009-0003-6559-863X"
+    },
+    {
+      "@type": "Person",
+      "name": "Mohamed Hafez",
+      "affiliation": "Vector Institute",
+      "url": "https://orcid.org/0009-0006-2415-7709"
+    },
+    {
+      "@type": "Person",
+      "name": "Siddharth Arora",
+      "affiliation": "University of Oxford",
+      "url": "https://orcid.org/0000-0001-6499-6941"
+    }
+  ]
+}
+    </script>
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="preload" href="assets/fonts/Karbon-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css?v=e70b08dd">
+    <script src="js/main.js?v=e1b22732" defer></script>
+    <script src="js/globe.js?v=1c3a08b4" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle">
-  <meta property="og:description" content="212 works across the deepfake lifecycle, organized around five forensic assumptions that detectors implicitly rely on.">
-  <meta property="og:url" content="https://vectorinstitute.github.io/deepfakes-survey-2026/">
-  <meta property="og:image" content="https://vectorinstitute.github.io/deepfakes-survey-2026/images/figure7-lifecycle.png">
-  <meta name="twitter:card" content="summary_large_image">
+    <header class="site-header" data-header>
+      <nav class="nav shell" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Deepfakes survey home">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/logos/vector-black.webp" alt=""></span>
+          <span>Deepfakes Survey</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links" data-nav-links>
+          <a href="#assumptions">Assumptions</a>
+          <a href="#lifecycle">Lifecycle</a>
+          <a href="#review">Review</a>
+          <a href="#findings">Findings</a>
+          <a href="#agenda">Agenda</a>
+          <a href="map.html">Paper map</a>
+          <a href="#citation">Citation</a>
+        </div>
+      </nav>
+    </header>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-</head>
-<body>
-
-  <!-- ============================ HERO ============================ -->
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-
-            <div class="vector-mark">
-              <a href="https://vectorinstitute.ai" target="_blank" rel="noopener">
-                <img src="images/vector-logo.png" alt="Vector Institute">
-              </a>
-              <img src="images/aixpert-logo.png" alt="AIXPERT">
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-card shell">
+          <div class="hero-panel">
+            <div class="hero-copy" data-reveal>
+              <p class="eyebrow">Survey · 212 works reviewed</p>
+              <h1><span>Deepfakes in the</span><span>Foundation-Model</span><span><em>Era</em></span></h1>
+              <p class="subtitle">A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle</p>
             </div>
-
-            <h1 class="title is-1 publication-title">Deepfakes in the Foundation-Model Era</h1>
-            <p class="is-size-5 publication-subtitle">A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle</p>
-
-            <div class="is-size-5 publication-authors">
-              <span class="author-block">Shaina Raza,</span>
-              <span class="author-block">Jessee Ho,</span>
-              <span class="author-block">Ahmed Y. Radwan,</span>
-              <span class="author-block">Mohamed Hafez</span>
+            <a class="hero-network" href="map.html" data-globe aria-label="Open the paper map" data-reveal><img src="assets/network.svg" alt="Network of the works cited in the survey"></a>
+          </div>
+          <div class="hero-body" data-reveal>
+            <p class="lede">A detector can only use the evidence that generation leaves behind and that distribution does not erase.</p>
+            <div class="authors" aria-label="Authors">
+              <a href="https://orcid.org/0000-0003-1061-5845">Shaina Raza<sup>1</sup></a>
+              <a href="https://orcid.org/0009-0005-0409-4854">Jessee Ho<sup>1</sup></a>
+              <a href="https://orcid.org/0009-0003-6559-863X">Ahmed Y. Radwan<sup>1</sup></a>
+              <a href="https://orcid.org/0009-0006-2415-7709">Mohamed Hafez<sup>1</sup></a>
+              <a href="https://orcid.org/0000-0001-6499-6941">Siddharth Arora<sup>2</sup></a>
             </div>
-
-            <div class="is-size-6 publication-authors">
-              <span class="author-block">Vector Institute for Artificial Intelligence</span>
+            <p class="affiliations"><span><sup>1</sup>Vector Institute</span><span><sup>2</sup>University of Oxford</span></p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419">Preprint</a>
+              <a class="button button-secondary" href="https://github.com/VectorInstitute/deepfakes-survey-2026">Code</a>
+              <a class="button button-secondary" href="map.html">Paper map</a>
             </div>
+          </div>
+        </div>
+      </section>
 
-            <div class="column has-text-centered">
-              <div class="publication-links">
+      <section class="section intro-section" id="abstract">
+        <div class="shell narrow">
+          <p class="section-kicker" data-reveal>Abstract</p>
+          <h2 data-reveal>Does the evidence still exist when a decision must be made?</h2>
+          <p class="abstract" data-reveal>
+            Deepfake detection is usually measured on curated benchmarks, yet synthetic video often reaches audiences through
+            social-media platforms that compress, resize, re-encode, crop, and repost it before downstream detection. The
+            practical question is therefore not whether a detector separates real from fake under laboratory conditions, but
+            whether the evidence it depends on still exists at the moment a decision must be made. This survey reviews 212 works
+            on generative audio-video deepfakes across the full lifecycle of creation, platform distribution, detection,
+            provenance, and remediation. We organize the review around five forensic assumptions that detectors implicitly rely
+            on: that a manipulated region leaves a boundary, that a generator leaves a stable fingerprint, that test data resemble
+            training data, that forensic signals survive processing, and that signal-level evidence, within one modality or from
+            independently manipulated modalities, is sufficient. Using these assumptions as a common lens, we present an
+            evidence-based taxonomy of generation methods, review signal-driven, learning-based, reasoning-based, agentic, and
+            adversarially robust detection, and examine provenance mechanisms including content credentials and watermarking
+            alongside emerging disclosure and takedown regulation. We code 49 detectors and 23 benchmarks against these
+            assumptions with a documented scheme. Two findings recur. First, distribution shift is addressed far more often than
+            signal survival: 32 of the detectors are designed and evaluated for unseen data, whereas four are designed and
+            evaluated for processing such as compression. Second, benchmarks show the same imbalance: two label processing
+            conditions, and only two include jointly generated audio-video content, so the effect of joint generation on
+            cross-modal detection is only beginning to be measured. We close with evaluation protocols that report which
+            assumptions a benchmark actually exercises.
+          </p>
+        </div>
+      </section>
 
-                <span class="link-block">
-                  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419" target="_blank" rel="noopener"
-                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon" aria-hidden="true">
-                      <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M4 0h5.293A1 1 0 0 1 10 .293L13.707 4a1 1 0 0 1 .293.707V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2Zm5.5 1.5V4a.5.5 0 0 0 .5.5h2.5L9.5 1.5ZM5 7.5A.5.5 0 0 1 5.5 7h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5Zm0 2.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5Zm0 2.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5Z"/></svg>
-                    </span>
-                    <span>Paper</span>
-                  </a>
-                </span>
-
-                <span class="link-block">
-                  <a href="https://github.com/VectorInstitute/deepfakes-survey-2026" target="_blank" rel="noopener"
-                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon" aria-hidden="true">
-                      <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-
-                <span class="link-block">
-                  <a href="#BibTeX" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon" aria-hidden="true">
-                      <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M2 2.5A1.5 1.5 0 0 1 3.5 1h6.086a1.5 1.5 0 0 1 1.06.44l2.915 2.914A1.5 1.5 0 0 1 14 5.414V13.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-11ZM3.5 2a.5.5 0 0 0-.5.5v11a.5.5 0 0 0 .5.5h9a.5.5 0 0 0 .5-.5V6H10a1 1 0 0 1-1-1V2H3.5ZM10 2.207V5h2.793L10 2.207ZM5 8.5A.5.5 0 0 1 5.5 8h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5Zm0 2.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5Z"/></svg>
-                    </span>
-                    <span>BibTeX</span>
-                  </a>
-                </span>
-
-              </div>
+      <section class="section framework-section" id="assumptions">
+        <div class="shell">
+          <div class="section-heading split-heading" data-reveal>
+            <div>
+              <p class="section-kicker">The framework</p>
+              <h2>Five assumptions behind deepfake detection.</h2>
             </div>
-
+            <p>Each one can fail, either when the media is generated or after it is shared. A5 has two parts.</p>
+          </div>
+          <div class="framework-grid">
+          <div class="factor-grid">
+            <article class="factor-card" data-reveal><p class="factor-number">A1</p><h3>Boundary</h3><p>A manipulated region leaves a boundary.</p></article>
+            <article class="factor-card" data-reveal><p class="factor-number">A2</p><h3>Fingerprint</h3><p>A generator leaves a stable fingerprint.</p></article>
+            <article class="factor-card" data-reveal><p class="factor-number">A3</p><h3>Train–test similarity</h3><p>Test videos resemble the training data.</p></article>
+            <article class="factor-card" data-reveal><p class="factor-number">A4</p><h3>Signal survival</h3><p>Forensic signals survive processing.</p></article>
+            <article class="factor-card" data-reveal><p class="factor-number">A5a</p><h3>One modality suffices</h3><p>Evidence from a single modality is enough.</p></article>
+            <article class="factor-card" data-reveal><p class="factor-number">A5b</p><h3>Independent edits</h3><p>Audio and video are manipulated independently.</p></article>
+          </div>
+          <figure class="paper-figure framed-figure" data-reveal style="--ar: 1.751">
+            <a class="figure-zoom" href="assets/figures/assumptions.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/assumptions.webp" alt="Six panels showing how each assumption can fail: full synthesis has no seam, a model update changes the fingerprint, training faces differ from test scenes, re-encoding erases detail, a cloned voice accompanies original video, and a joint model synchronizes speech and lips." width="2000" height="1142" loading="lazy"></a>
+            <figcaption>How each forensic assumption can fail. The spectra and waveforms are schematic.</figcaption>
+          </figure>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- ============================ TEASER ============================ -->
-  <section class="hero teaser">
-    <div class="container is-max-desktop">
-      <div class="hero-body">
-        <div class="publication-banner">
-          <img src="images/figure7-lifecycle.png" alt="The deepfake lifecycle across creation, platform processing, circulation, and review and response, annotated with the forensic assumptions that may fail at each stage">
+      <section class="section evidence-section" id="lifecycle">
+        <div class="shell">
+          <div class="section-heading split-heading" data-reveal>
+            <div>
+              <p class="section-kicker">The lifecycle</p>
+              <h2>Each stage puts different assumptions at risk.</h2>
+            </div>
+            <p>Reposting can send a clip through platform processing again. Provenance records, where available, link copies back to their source.</p>
+          </div>
+          <figure class="paper-figure framed-figure" data-reveal style="--ar: 2.345">
+            <a class="figure-zoom" href="assets/figures/lifecycle.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/lifecycle.webp" alt="A clip moves from creation through platform processing and circulation to review and response. Each stage lists the assumptions that may fail, with provenance records and measures of spread below." width="2000" height="853" loading="lazy"></a>
+            <figcaption>Forensic evidence across the social media lifecycle.</figcaption>
+          </figure>
         </div>
-        <p class="caption has-text-centered">
-          A deepfake passes through creation, platform processing, circulation, and review.
-          Each stage can weaken or remove the evidence a detector needs.
-        </p>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- ============================ ABSTRACT ============================ -->
-  <section class="section hero is-light">
-    <div class="container is-max-desktop">
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          <h2 class="title is-3">Abstract</h2>
-          <div class="content has-text-justified">
-            <p>
-              Deepfake detection depends on the forensic evidence that generation leaves behind and the extent to which that evidence survives distribution. Fully synthetic videos can lack compositing boundaries, joint audio–video generation can preserve cross-modal consistency, and platform processing can further weaken the remaining forensic traces. We survey 212 works on audiovisual deepfakes across the social media lifecycle, encompassing generation, detection, distribution, provenance, and remediation. We organize the literature around five forensic assumptions concerning manipulation boundaries, generator fingerprints, train–test similarity, signal survival, and the sufficiency of forensic cues within and across modalities. Using this framework, we connect generative techniques to their potential forensic traces, characterize the evidence required by detection methods, and examine which assumptions existing benchmarks can evaluate. Among 49 sampled detectors, 32 incorporate and evaluate mechanisms addressing distribution shift, whereas only four meet both criteria for signal degradation under post-processing. Among 23 sampled benchmarks, only two provide labeled processing conditions in their released data. These findings reveal an imbalance between research on generalization to unseen data and evaluation of forensic evidence under realistic distribution conditions. We conclude with an evaluation agenda covering emerging generation paradigms, paired measurements of platform transformations, propagation-aware detection, and evidence-informed human review.
-            </p>
+      <section class="section method-section" id="review">
+        <div class="shell">
+          <div class="section-heading split-heading" data-reveal>
+            <div>
+              <p class="section-kicker">The review</p>
+              <h2>From 1,247 records to 212 works.</h2>
+            </div>
+            <p>Eight databases and repositories, January 2017 to August 2026. AI-assisted screening, with eligibility decisions verified by people.</p>
+          </div>
+          <div class="method-grid">
+          <ol class="funnel" data-reveal>
+            <li><strong>1,247</strong><span>records identified</span></li>
+            <li><strong>1,044</strong><span>titles and abstracts screened</span></li>
+            <li><strong>430</strong><span>full texts assessed</span></li>
+            <li><strong>212</strong><span>works reviewed</span></li>
+          </ol>
+          <figure class="paper-figure framed-figure" data-reveal style="--ar: 2.220">
+            <a class="figure-zoom" href="assets/figures/timeline.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/timeline.webp" alt="Timeline of generation methods from autoencoder face swaps in 2017 to joint audio-video generation in 2025 and 2026, showing whether assumptions A1, A2, and A5b hold in each period." width="2000" height="901" loading="lazy"></a>
+            <figcaption>Generation methods by approximate period of prominence, and whether A1, A2, and A5b still hold.</figcaption>
+          </figure>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- ============================ ASSUMPTIONS ============================ -->
-  <section class="section hero is-small">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">Five Forensic Assumptions</h2>
-
-      <div class="columns is-multiline is-variable is-3">
-        <div class="column is-one-third-desktop is-half-tablet">
-          <div class="assumption-card">
-            <span class="assumption-key">A1</span>
-            <h3>Boundary</h3>
-            <p>A manipulated region leaves a boundary. Fails for fully synthetic video.</p>
+      <section class="section evidence-section" id="corpus">
+        <div class="shell">
+          <div class="section-heading split-heading" data-reveal>
+            <div>
+              <p class="section-kicker">The corpus</p>
+              <h2>Research concentrates on creation and detection.</h2>
+            </div>
+            <p>See how the works cited in the survey connect in the <a href="map.html">paper map</a>.</p>
+          </div>
+          <div class="stats-grid">
+            <article data-reveal><strong>212</strong><span>works reviewed</span></article>
+            <article data-reveal><strong>75%</strong><span>peer-reviewed</span></article>
+            <article data-reveal><strong>76%</strong><span>on creation and detection</span></article>
+            <article data-reveal><strong>13%</strong><span>on distribution, provenance, and remediation</span></article>
+          </div>
+          <div class="profile-grid">
+          <figure class="figure-card" data-reveal style="--ar: 1.139">
+            <a class="figure-zoom" href="assets/figures/stage-coverage.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/stage-coverage.webp" alt="Works per lifecycle stage: creation 81, detection 81, foundations and other 23, provenance 13, remediation 8, distribution 6." width="1600" height="1405" loading="lazy"></a>
+            <figcaption>Works by lifecycle stage.</figcaption>
+          </figure>
+          <figure class="figure-card" data-reveal style="--ar: 1.139">
+            <a class="figure-zoom" href="assets/figures/venues.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/venues.webp" alt="Works by publication venue, led by CVPR with 42 and arXiv or preprint with 36." width="1600" height="1405" loading="lazy"></a>
+            <figcaption>Works by publication source.</figcaption>
+          </figure>
+          <figure class="figure-card" data-reveal style="--ar: 1.158">
+            <a class="figure-zoom" href="assets/figures/year-role.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/year-role.webp" alt="Works per year by generation or detection role, peaking at 59 in 2024; 2026 is partial." width="1600" height="1382" loading="lazy"></a>
+            <figcaption>Works per year by role. 2026 covers January to August.</figcaption>
+          </figure>
+          <figure class="figure-card" data-reveal style="--ar: 1.159">
+            <a class="figure-zoom" href="assets/figures/arms-race.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/arms-race.webp" alt="Cumulative generation and detection works, reaching 83 and 85 in 2026." width="1600" height="1380" loading="lazy"></a>
+            <figcaption>Cumulative generation and detection works.</figcaption>
+          </figure>
           </div>
         </div>
-        <div class="column is-one-third-desktop is-half-tablet">
-          <div class="assumption-card">
-            <span class="assumption-key">A2</span>
-            <h3>Fingerprint</h3>
-            <p>A generator leaves a stable fingerprint. Fails across versions and chained generators.</p>
+      </section>
+
+      <section class="section findings-section" id="findings">
+        <div class="shell">
+          <div class="section-heading split-heading" data-reveal>
+            <div>
+              <p class="section-kicker">Key findings</p>
+              <h2>Detectors prepare for new data, not for lost signal.</h2>
+            </div>
+            <p>The counts describe the detectors and benchmarks we coded, not the whole field. <a href="https://github.com/VectorInstitute/deepfakes-survey-2026/tree/main/data">Get the coded data</a>.</p>
+          </div>
+          <div class="results">
+            <article class="result" data-reveal>
+              <h3>Few of the 49 detectors handle both new data and lost signal.</h3>
+              <p><b>32</b> are designed and evaluated for unseen data (A3), but only <b>4</b> for processing such as compression (A4). Only <b>3</b> do both: ID-Reveal, LipForensics, and LAA-Net.</p>
+              <figure class="code-chart">
+              <div class="code-key"><span><i class="k0"></i>Mitigates (M)</span><span><i class="k1"></i>Depends (D)</span><span><i class="k2"></i>Not applicable (–)</span></div>
+              <div class="code-row"><span class="code-name"><b>A1</b> Boundary</span><span class="code-bar"><i class="k0" style="flex:1" title="Mitigates (M): 1">1</i><i class="k1" style="flex:14" title="Depends (D): 14">14</i><i class="k2" style="flex:34" title="Not applicable (–): 34">34</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A2</b> Fingerprint</span><span class="code-bar"><i class="k0" style="flex:31" title="Mitigates (M): 31">31</i><i class="k1" style="flex:14" title="Depends (D): 14">14</i><i class="k2" style="flex:4" title="Not applicable (–): 4">4</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A3</b> Train–test similarity</span><span class="code-bar"><i class="k0" style="flex:32" title="Mitigates (M): 32">32</i><i class="k1" style="flex:15" title="Depends (D): 15">15</i><i class="k2" style="flex:2" title="Not applicable (–): 2">2</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A4</b> Signal survival</span><span class="code-bar"><i class="k0" style="flex:4" title="Mitigates (M): 4">4</i><i class="k1" style="flex:45" title="Depends (D): 45">45</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A5a</b> One modality suffices</span><span class="code-bar"><i class="k0" style="flex:8" title="Mitigates (M): 8">8</i><i class="k1" style="flex:41" title="Depends (D): 41">41</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A5b</b> Independent edits</span><span class="code-bar"><i class="k1" style="flex:4" title="Depends (D): 4">4</i><i class="k2" style="flex:45" title="Not applicable (–): 45">45</i></span></div>
+              <figcaption>49 detectors, counted from Table 3 of the paper.</figcaption>
+            </figure>
+            </article>
+            <article class="result" data-reveal>
+              <h3>Few of the 23 benchmarks control both new data and processing.</h3>
+              <p><b>15</b> provide disjoint splits (A3), but only <b>2</b> label processing conditions (A4): FaceForensics++ and the ASVspoof series. <b>None</b> controls all six factors.</p>
+              <figure class="code-chart">
+              <div class="code-key"><span><i class="k0"></i>Controlled (C)</span><span><i class="k1"></i>Uncontrolled (U)</span><span><i class="k2"></i>Absent (N)</span></div>
+              <div class="code-row"><span class="code-name"><b>A1</b> Boundary</span><span class="code-bar"><i class="k0" style="flex:9" title="Controlled (C): 9">9</i><i class="k1" style="flex:1" title="Uncontrolled (U): 1">1</i><i class="k2" style="flex:13" title="Absent (N): 13">13</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A2</b> Fingerprint</span><span class="code-bar"><i class="k0" style="flex:11" title="Controlled (C): 11">11</i><i class="k1" style="flex:10" title="Uncontrolled (U): 10">10</i><i class="k2" style="flex:2" title="Absent (N): 2">2</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A3</b> Train–test similarity</span><span class="code-bar"><i class="k0" style="flex:15" title="Controlled (C): 15">15</i><i class="k1" style="flex:6" title="Uncontrolled (U): 6">6</i><i class="k2" style="flex:2" title="Absent (N): 2">2</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A4</b> Signal survival</span><span class="code-bar"><i class="k0" style="flex:2" title="Controlled (C): 2">2</i><i class="k1" style="flex:8" title="Uncontrolled (U): 8">8</i><i class="k2" style="flex:13" title="Absent (N): 13">13</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A5a</b> One modality suffices</span><span class="code-bar"><i class="k0" style="flex:5" title="Controlled (C): 5">5</i><i class="k1" style="flex:4" title="Uncontrolled (U): 4">4</i><i class="k2" style="flex:14" title="Absent (N): 14">14</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A5b</b> Independent edits</span><span class="code-bar"><i class="k1" style="flex:2" title="Uncontrolled (U): 2">2</i><i class="k2" style="flex:21" title="Absent (N): 21">21</i></span></div>
+              <figcaption>23 benchmarks, counted from Table 6 of the paper.</figcaption>
+            </figure>
+            </article>
+          </div>
+          <div class="result-cards">
+            <article data-reveal><h3><strong>34</strong> of 49</h3><p>detectors use cues that do not involve a compositing boundary (A1).</p></article>
+            <article data-reveal><h3><strong>16</strong> of 32</h3><p>detectors that address new data are mainly tested on the same pair, from FaceForensics++ to Celeb-DF.</p></article>
+            <article data-reveal><h3><strong>14</strong> of 49</h3><p>detectors are explicitly evaluated on diffusion or foundation-model media; 33 report no such test.</p></article>
+            <article data-reveal><h3><strong>0</strong> studies</h3><p>of propagation we reviewed reported how long a deepfake spreads before it is first detected.</p></article>
           </div>
         </div>
-        <div class="column is-one-third-desktop is-half-tablet">
-          <div class="assumption-card">
-            <span class="assumption-key">A3</span>
-            <h3>Alignment</h3>
-            <p>Test videos resemble the training data. Fails on unseen generators and domains.</p>
+      </section>
+
+      <section class="section contributions-section" id="agenda">
+        <div class="shell">
+          <div class="section-heading split-heading" data-reveal>
+            <div>
+              <p class="section-kicker">Evaluation agenda</p>
+              <h2>Test each assumption on its own.</h2>
+            </div>
+            <p>Use matched clips from seen and unseen generators, before and after platform processing.</p>
+          </div>
+          <div class="checklist">
+            <article data-reveal><h3>A1 · Boundaries</h3><p>Compare composites and fully generated clips against matched authentic controls.</p></article>
+            <article data-reveal><h3>A2 · Fingerprints</h3><p>Hold out entire generator families, then test unseen checkpoints and model chains within known families.</p></article>
+            <article data-reveal><h3>A3 · Data shift</h3><p>Test on later releases, varying generator, domain, or identity separately.</p></article>
+            <article data-reveal><h3>A4 · Processing</h3><p>Pair originals with copies after upload, repeated sharing, screen recording, or audio transcoding.</p></article>
+            <article data-reveal><h3>A5a · Modality</h3><p>Test matched clips with authentic audio and video, either stream altered, or both altered.</p></article>
+            <article data-reveal><h3>A5b · Independence</h3><p>Compare conditioned and jointly generated clips with independent edits, using the same detector.</p></article>
+          </div>
+          <div class="protocol-strip" data-reveal>
+            <span>Also measure spread</span>
+            <ul><li>Detection delay</li><li>Posts reached</li><li>Platforms reached</li><li>Share undetected</li></ul>
           </div>
         </div>
-        <div class="column is-one-third-desktop is-half-tablet">
-          <div class="assumption-card">
-            <span class="assumption-key">A4</span>
-            <h3>Survival</h3>
-            <p>Forensic signals survive processing. Fails under platform compression and re-encoding.</p>
-          </div>
-        </div>
-        <div class="column is-one-third-desktop is-half-tablet">
-          <div class="assumption-card">
-            <span class="assumption-key">A5a</span>
-            <h3>Sufficiency</h3>
-            <p>Evidence from one modality is enough. Fails when a cloned voice is paired with authentic video.</p>
-          </div>
-        </div>
-        <div class="column is-one-third-desktop is-half-tablet">
-          <div class="assumption-card">
-            <span class="assumption-key">A5b</span>
-            <h3>Independence</h3>
-            <p>Audio and video are manipulated independently. Fails when one model generates both.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- ============================ CORPUS ============================ -->
-  <section class="section hero is-small is-light">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">The Evidence Gap</h2>
-
-      <div class="columns is-centered stat-row has-text-centered">
-        <div class="column stat">
-          <div class="stat-value">212</div>
-          <div class="stat-label">works reviewed</div>
-        </div>
-        <div class="column stat">
-          <div class="stat-value">74%</div>
-          <div class="stat-label">peer-reviewed</div>
-        </div>
-        <div class="column stat">
-          <div class="stat-value">75%</div>
-          <div class="stat-label">creation &amp; detection</div>
-        </div>
-        <div class="column stat">
-          <div class="stat-value">12%</div>
-          <div class="stat-label">distribution, provenance, remediation</div>
-        </div>
-      </div>
-
-      <div class="columns is-centered" style="margin-top:1.5rem;">
-        <div class="column is-two-thirds">
-          <div class="figure-card">
-            <img src="images/figure3a-stage-coverage.png" alt="Bar chart of lifecycle-stage coverage: creation 81, detection 79, foundations and other 26, provenance 12, remediation 8, distribution 6">
-            <p class="caption">
-              The stages that determine what evidence survives to a detector are among the least studied.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ PIPELINE ============================ -->
-  <section class="section hero is-small">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">Where the Evidence Comes From</h2>
-      <div class="figure-card">
-        <img src="images/figure4-pipeline.png" alt="Five-stage deepfake pipeline: data acquisition, preprocessing, generation, post-processing, and dissemination">
-        <p class="caption">
-          The deepfake pipeline, from data acquisition to dissemination. Every stage adds, alters, or suppresses
-          forensic traces.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ RESOURCES ============================ -->
-  <section class="section hero is-small is-light">
-    <div class="container is-max-desktop has-text-centered">
-      <h2 class="title is-3">Paper List</h2>
-      <div class="content">
-        <p>
-          All 255 references, grouped by year and by the role each plays in the survey, are on GitHub.
-        </p>
-      </div>
-      <a href="https://github.com/VectorInstitute/deepfakes-survey-2026" target="_blank" rel="noopener"
-         class="external-link button is-normal is-rounded is-dark">
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-        </span>
-        <span>Browse the list</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- ============================ BIBTEX ============================ -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title is-3 has-text-centered">BibTeX</h2>
-      <pre><code>@article{raza2026deepfakes,
+      <section class="section citation-section" id="citation">
+        <div class="shell closing-stack">
+          <div class="citation-grid">
+            <div data-reveal>
+              <p class="section-kicker">Citation</p>
+              <h2>Cite this work.</h2>
+              <p>Questions? <a href="mailto:shaina.raza@vectorinstitute.ai">shaina.raza@vectorinstitute.ai</a></p>
+            </div>
+            <div class="citation-box" data-reveal>
+              <pre><code id="bibtex">@article{raza2026deepfakes,
   title     = {Deepfakes in the Foundation-Model Era: A Survey of
                Forensics, Generation and Distribution Across
                Social Media Lifecycle},
-  author    = {Raza, Shaina and Ho, Jessee and Radwan, Ahmed Y. and
-               Hafez, Mohamed},
+  author    = {Raza, Shaina and Ho, Jessee and Radwan, Ahmed Y.
+               and Hafez, Mohamed and Arora, Siddharth},
   journal   = {SSRN Electronic Journal},
   year      = {2026},
   month     = {November},
   doi       = {10.2139/ssrn.7761419},
   url       = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419}
 }</code></pre>
-    </div>
-  </section>
-
-  <!-- ============================ FOOTER ============================ -->
-  <footer class="footer">
-    <div class="container">
-      <div class="columns is-centered">
-        <div class="column is-8">
-          <div class="content has-text-centered">
-            <p>
-              Contact: <a href="mailto:shaina.raza@vectorinstitute.ai">shaina.raza@vectorinstitute.ai</a>
-            </p>
-            <p>
-              Resources used in preparing this research were provided, in part, by the Province of Ontario,
-              the Government of Canada through CIFAR, and companies sponsoring the
-              <a href="http://www.vectorinstitute.ai/#partners" target="_blank" rel="noopener">Vector Institute</a>.
-              This research was funded by the EU's Horizon Europe project AIXPERT (ID 101214389).
-            </p>
-            <p>
-              This page was built using the
-              <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>
-              which was adopted from the
-              <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a> project page.
-              You are free to borrow the source code of this website, we just ask that you link back to
-              <a href="https://horwitz.ai/probex" target="_blank" rel="noopener">this page</a> in the footer.
-              <br>
-              This website is licensed under a
-              <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-              Commons Attribution-ShareAlike 4.0 International License</a>.
-            </p>
+              <button class="copy-button" type="button" data-copy data-copy-target="bibtex">
+                <span data-copy-label>Copy BibTeX</span>
+              </button>
+            </div>
+          </div>
+          <div class="ack-band" id="acknowledgements" data-reveal>
+            <p class="section-kicker">Acknowledgements</p>
+            <p>Resources used in preparing this research were provided, in part, by the Province of Ontario, the Government of Canada through CIFAR, and companies sponsoring the Vector Institute. This research was funded by the EU’s Horizon Europe project AIXPERT (ID 101214389).</p>
+            <div class="partner-logos">
+              <a href="https://vectorinstitute.ai/" aria-label="Vector Institute"><img src="assets/logos/vector-black.webp" alt="Vector Institute"></a>
+              <a href="https://aixpert.eu/" aria-label="AIXPERT project"><img src="assets/logos/aixpert.webp" alt="AIXPERT"></a>
+            </div>
           </div>
         </div>
-      </div>
-    </div>
-  </footer>
+      </section>
+    </main>
 
-</body>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>Deepfakes in the Foundation-Model Era</p>
+        <p>© <span data-year>2026</span> · <a href="https://github.com/VectorInstitute/deepfakes-survey-2026">View on GitHub</a></p>
+      </div>
+    </footer>
+  </body>
 </html>
