@@ -154,8 +154,8 @@ def readme_list() -> list[dict]:
     """Every entry of the README paper list, with its area and topic."""
     rows, area, topic = [], None, None
     for line in (ROOT / "README.md").read_text(encoding="utf-8").splitlines():
-        if line.startswith("## "):
-            area, topic = next((p for p in AREAS if line[3:].startswith(p)), None), None
+        if line.startswith(("## ", "### ")):
+            area, topic = next((p for p in AREAS if line.lstrip("# ").startswith(p)), None), None
         elif m := re.match(r"<summary><strong>(.+?)</strong>", line):
             topic = m[1].replace("&amp;", "&")
         elif area and topic and (m := re.match(r"- \[(\d{4})\] \*\*(.+?)\*\*(.*)", line)):

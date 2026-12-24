@@ -2088,6 +2088,7 @@ html { scroll-snap-type: none; scroll-padding-top: 4.75rem; }
   .hero h1 { font-size: 2.4rem; }
   .authors { flex-direction: row; }
 }
+@media (min-width: 961px) { .ack-band { grid-template-columns: max-content minmax(0, 1fr) auto; column-gap: 2rem; } }
 
 /* ---------- Paper map ---------- */
 .pm-head h1 { margin: 0; font-size: var(--text-xl); }
