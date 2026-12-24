@@ -11,7 +11,7 @@
   <meta property="og:title" content="Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle">
   <meta property="og:description" content="212 works across the deepfake lifecycle, organized around five forensic assumptions that detectors implicitly rely on.">
   <meta property="og:url" content="https://vectorinstitute.github.io/deepfakes-survey-2026/">
-  <meta property="og:image" content="https://vectorinstitute.github.io/deepfakes-survey-2026/images/figure5-lifecycle.png">
+  <meta property="og:image" content="https://vectorinstitute.github.io/deepfakes-survey-2026/images/figure7-lifecycle.png">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,11 +97,11 @@
     <div class="container is-max-desktop">
       <div class="hero-body">
         <div class="publication-banner">
-          <img src="images/figure5-lifecycle.png" alt="The deepfake lifecycle from creation through platform upload, distribution, detection, provenance, and remediation, annotated with the forensic assumptions at risk at each stage">
+          <img src="images/figure7-lifecycle.png" alt="The deepfake lifecycle across creation, platform processing, circulation, and review and response, annotated with the forensic assumptions that may fail at each stage">
         </div>
         <p class="caption has-text-centered">
-          A deepfake passes through creation, upload, distribution, detection, provenance, and remediation.
-          Each stage can remove the evidence a detector needs.
+          A deepfake passes through creation, platform processing, circulation, and review.
+          Each stage can weaken or remove the evidence a detector needs.
         </p>
       </div>
     </div>
@@ -115,7 +115,7 @@
           <h2 class="title is-3">Abstract</h2>
           <div class="content has-text-justified">
             <p>
-              Deepfake detection is usually measured on curated benchmarks, yet synthetic video often reaches audiences through social-media platforms that compress, resize, re-encode, crop, and repost it before downstream detection. The practical question is therefore not whether a detector separates real from fake under laboratory conditions, but whether the evidence it depends on still exists at the moment a decision must be made. This survey reviews 212 works on generative audio-video deepfakes across the full lifecycle of creation, platform distribution, detection, provenance, and remediation. We organize the review around five forensic assumptions that detectors implicitly rely on: that a manipulated region leaves a boundary, that a generator leaves a stable fingerprint, that test data resemble training data, that forensic signals survive processing, and that low-level clues are sufficient. Using these assumptions as a common lens, we present an evidence-based taxonomy of generation methods, review signal-driven, learning-based, reasoning-based, agentic, and adversarially robust detection, and examine provenance mechanisms including content credentials and watermarking alongside emerging disclosure and takedown regulation. Two findings recur. First, foundation-model generation can weaken several assumptions at once, since fully synthetic and jointly generated audio-video content may remove compositing boundaries and reduce exploitable cross-modal inconsistencies. Second, the literature is concentrated on creation and detection, with distribution, provenance, and remediation together accounting for 13% of the corpus. We close with evaluation protocols that report which assumptions a benchmark actually exercises.
+              Deepfake detection depends on the forensic evidence that generation leaves behind and the extent to which that evidence survives distribution. Fully synthetic videos can lack compositing boundaries, joint audio–video generation can preserve cross-modal consistency, and platform processing can further weaken the remaining forensic traces. We survey 212 works on audiovisual deepfakes across the social media lifecycle, encompassing generation, detection, distribution, provenance, and remediation. We organize the literature around five forensic assumptions concerning manipulation boundaries, generator fingerprints, train–test similarity, signal survival, and the sufficiency of forensic cues within and across modalities. Using this framework, we connect generative techniques to their potential forensic traces, characterize the evidence required by detection methods, and examine which assumptions existing benchmarks can evaluate. Among 49 sampled detectors, 32 incorporate and evaluate mechanisms addressing distribution shift, whereas only four meet both criteria for signal degradation under post-processing. Among 23 sampled benchmarks, only two provide labeled processing conditions in their released data. These findings reveal an imbalance between research on generalization to unseen data and evaluation of forensic evidence under realistic distribution conditions. We conclude with an evaluation agenda covering emerging generation paradigms, paired measurements of platform transformations, propagation-aware detection, and evidence-informed human review.
             </p>
           </div>
         </div>
@@ -129,39 +129,46 @@
       <h2 class="title is-3 has-text-centered">Five Forensic Assumptions</h2>
 
       <div class="columns is-multiline is-variable is-3">
-        <div class="column is-one-fifth-desktop is-half-tablet">
+        <div class="column is-one-third-desktop is-half-tablet">
           <div class="assumption-card">
             <span class="assumption-key">A1</span>
             <h3>Boundary</h3>
             <p>A manipulated region leaves a boundary. Fails for fully synthetic video.</p>
           </div>
         </div>
-        <div class="column is-one-fifth-desktop is-half-tablet">
+        <div class="column is-one-third-desktop is-half-tablet">
           <div class="assumption-card">
             <span class="assumption-key">A2</span>
             <h3>Fingerprint</h3>
             <p>A generator leaves a stable fingerprint. Fails across versions and chained generators.</p>
           </div>
         </div>
-        <div class="column is-one-fifth-desktop is-half-tablet">
+        <div class="column is-one-third-desktop is-half-tablet">
           <div class="assumption-card">
             <span class="assumption-key">A3</span>
             <h3>Alignment</h3>
             <p>Test videos resemble the training data. Fails on unseen generators and domains.</p>
           </div>
         </div>
-        <div class="column is-one-fifth-desktop is-half-tablet">
+        <div class="column is-one-third-desktop is-half-tablet">
           <div class="assumption-card">
             <span class="assumption-key">A4</span>
             <h3>Survival</h3>
             <p>Forensic signals survive processing. Fails under platform compression and re-encoding.</p>
           </div>
         </div>
-        <div class="column is-one-fifth-desktop is-half-tablet">
+        <div class="column is-one-third-desktop is-half-tablet">
           <div class="assumption-card">
-            <span class="assumption-key">A5</span>
+            <span class="assumption-key">A5a</span>
             <h3>Sufficiency</h3>
-            <p>Low-level clues are enough. Fails when audio and video are generated jointly.</p>
+            <p>Evidence from one modality is enough. Fails when a cloned voice is paired with authentic video.</p>
+          </div>
+        </div>
+        <div class="column is-one-third-desktop is-half-tablet">
+          <div class="assumption-card">
+            <span class="assumption-key">A5b</span>
+            <h3>Independence</h3>
+            <p>Audio and video are manipulated independently. Fails when one model generates both.</p>
           </div>
         </div>
       </div>
@@ -179,7 +186,7 @@
           <div class="stat-label">works reviewed</div>
         </div>
         <div class="column stat">
-          <div class="stat-value">73%</div>
+          <div class="stat-value">74%</div>
           <div class="stat-label">peer-reviewed</div>
         </div>
         <div class="column stat">
@@ -187,7 +194,7 @@
           <div class="stat-label">creation &amp; detection</div>
         </div>
         <div class="column stat">
-          <div class="stat-value">13%</div>
+          <div class="stat-value">12%</div>
           <div class="stat-label">distribution, provenance, remediation</div>
         </div>
       </div>
@@ -195,7 +202,7 @@
       <div class="columns is-centered" style="margin-top:1.5rem;">
         <div class="column is-two-thirds">
           <div class="figure-card">
-            <img src="images/figure3a-stage-coverage.png" alt="Bar chart of lifecycle-stage coverage: creation 94, detection 85, foundations 32, provenance 16, remediation 8, distribution 4">
+            <img src="images/figure3a-stage-coverage.png" alt="Bar chart of lifecycle-stage coverage: creation 81, detection 79, foundations and other 26, provenance 12, remediation 8, distribution 6">
             <p class="caption">
               The stages that determine what evidence survives to a detector are among the least studied.
             </p>
@@ -225,7 +232,7 @@
       <h2 class="title is-3">Paper List</h2>
       <div class="content">
         <p>
-          All 212 references, grouped by year and by the role each plays in the survey, are on GitHub.
+          All 255 references, grouped by year and by the role each plays in the survey, are on GitHub.
         </p>
       </div>
       <a href="https://github.com/VectorInstitute/deepfakes-survey-2026" target="_blank" rel="noopener"
