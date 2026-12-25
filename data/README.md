@@ -64,17 +64,7 @@ Applying the criteria:
 
 ## Coding and agreement
 
-Each code is based on the primary paper, and on the released data where a benchmark criterion requires labels. Two language models rated the studies, disagreements were resolved against the source papers, and human reviewers verified the final codes.
-
-Agreement between the two ratings, before disagreements were resolved:
-
-| Sample | Matching codes | Agreement | Cohen's κ |
-|---|---:|---:|---:|
-| Initial: 50 detectors and 22 benchmarks | 381 of 420 | 90.7% | 0.86 detectors, 0.84 benchmarks |
-| Added: 14 detectors | 68 of 84 | 81.0% | 0.70 |
-| Added: 12 benchmarks | 61 of 66 | 92.4% | 0.88 |
-
-Agreement counts only codes with two ratings. The final set keeps 49 detectors and 23 benchmarks from the initial round. Appendix A of the paper gives the full procedure.
+Each code is based on the primary paper, and on the released data where a benchmark criterion requires labels. Disagreements between ratings were resolved against the source papers, and human reviewers verified the final codes. Appendix A of the paper reports the full procedure and agreement.
 
 ## Fields
 
