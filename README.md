@@ -29,9 +29,18 @@ Deepfake detection is usually measured on curated benchmarks, yet most synthetic
 
 - [Key findings](#key-findings)
 - [The five forensic assumptions](#the-five-forensic-assumptions)
-- [Repository](#repository): layout and coded data
-- [Papers](#papers): [Foundations](#1-foundations--forensic-context) · [Generation](#2-generation-taxonomy-of-generative-deepfakes) · [Detection](#3-detection-localization--attribution) · [Social media lifecycle](#4-the-social-media-lifecycle) · [Datasets and benchmarks](#5-datasets--benchmarks) · [Related surveys](#6-related-surveys)
-- [Contributing](#contributing) · [Citation](#citation) · [License](#license)
+- [Repository](#repository)
+- [Papers](#papers)
+  - [1. Foundations & Forensic Context](#1-foundations--forensic-context)
+  - [2. Generation: Taxonomy of Generative Deepfakes](#2-generation-taxonomy-of-generative-deepfakes)
+  - [3. Detection, Localization & Attribution](#3-detection-localization--attribution)
+  - [4. The Social Media Lifecycle](#4-the-social-media-lifecycle)
+  - [5. Datasets & Benchmarks](#5-datasets--benchmarks)
+  - [6. Related Surveys](#6-related-surveys)
+- [Contributing](#contributing)
+- [Citation](#citation)
+- [License](#license)
+- [Acknowledgements](#acknowledgements)
 
 ## Key findings
 
