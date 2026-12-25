@@ -95,13 +95,13 @@ Section 2 of the survey: the five-stage attack pipeline, the generative paradigm
 - [2024] **FLUX** *Black Forest Labs* [[paper](https://github.com/black-forest-labs/flux)]
 - [2024] **Movie Gen: A Cast of Media Foundation Models** *Adam Polyak et al.* [[paper](https://arxiv.org/abs/2410.13720)]
 - [2024] **Scaling rectified flow transformers for high-resolution image synthesis** *Patrick Esser et al.* [[paper](https://arxiv.org/abs/2403.03206)]
-- [2024] **Sora: Creating Video from Text** *OpenAI* [[paper](https://openai.com/sora)]
-- [2024] **Veo: High-Fidelity Video Generation Model** *Google DeepMind* [[paper](https://deepmind.google/technologies/veo)]
+- [2024] **Sora: Creating Video from Text** *OpenAI* [[paper](https://openai.com/index/sora/)]
+- [2024] **Veo: Our most capable generative video model** *Google DeepMind* [[paper](https://web.archive.org/web/20240514182533/https://deepmind.google/technologies/veo/)]
 - [2024] **VideoPoet: A Large Language Model for Zero-Shot Video Generation** *Dan Kondratyuk et al.* [[paper](https://arxiv.org/abs/2312.14125)]
 
 **2023**
 
-- [2023] **3d gaussian splatting for real-time radiance field rendering** *Bernhard Kerbl et al.* [[paper](https://doi.org/10.1145/3592433)] [[code](https://github.com/graphdeco-inria/gaussian-splatting)]
+- [2023] **3D Gaussian splatting for real-time radiance field rendering** *Bernhard Kerbl et al.* [[paper](https://doi.org/10.1145/3592433)] [[code](https://github.com/graphdeco-inria/gaussian-splatting)]
 - [2023] **Align Your Latents: High-Resolution Video Synthesis with Latent Diffusion Models** *Andreas Blattmann et al.* [[paper](https://doi.org/10.1109/cvpr52729.2023.02161)]
 - [2023] **CogVideo: Large-Scale Pretraining for Text-to-Video Generation via Transformers** *Wenyi Hong et al.* [[paper](https://arxiv.org/abs/2205.15868)] [[code](https://github.com/zai-org/CogVideo)]
 
@@ -173,25 +173,28 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2025**
 
-- [2025] **Diffface: Diffusion-based face swapping with facial guidance** *Kihong Kim et al.* [[paper](https://doi.org/10.1016/j.patcog.2025.111451)] [[code](https://github.com/hxngiee/DiffFace)]
+- [2025] **DiffFace: Diffusion-based face swapping with facial guidance** *Kihong Kim et al.* [[paper](https://doi.org/10.1016/j.patcog.2025.111451)] [[code](https://github.com/hxngiee/DiffFace)]
 - [2025] **DreamID: High-Fidelity and Fast Diffusion-based Face Swapping via Triplet ID Group Learning** *Fulong Ye et al.* [[paper](https://doi.org/10.1145/3757377.3763963)]
 - [2025] **DynamicFace: High-Quality and Consistent Face Swapping for Image and Video using Composable 3D Facial Priors** *Runqi Wang et al.* [[paper](https://doi.org/10.1109/iccv51701.2025.01248)]
-- [2025] **REFace: Realistic and Efficient Face Swapping: A Unified Approach with Diffusion Models** *Sanoojan Baliah et al.* [[paper](https://arxiv.org/abs/2409.07269)] [[code](https://github.com/Sanoojan/REFace)]
+- [2025] **Realistic and Efficient Face Swapping: A Unified Approach with Diffusion Models** *Sanoojan Baliah et al.* [[paper](https://arxiv.org/abs/2409.07269)] [[code](https://github.com/Sanoojan/REFace)]
 
 **2024**
 
+- [2024] **Deepfake for the Good: Generating Avatars through Face-Swapping with Implicit Deepfake Generation** *Georgii Stanishevskii et al.* [[paper](https://arxiv.org/abs/2402.06390)] [[code](https://github.com/quereste/deepfake-for-the-good)]
 - [2024] **HiFiVFS: High Fidelity Video Face Swapping** *Chen Xu et al.* [[paper](https://arxiv.org/abs/2411.18293)]
-- [2024] **ImplicitDeepfake: Plausible Face-Swapping through Implicit Deepfake Generation using NeRF and Gaussian Splatting** *Mikołaj Pijarowski et al.* [[paper](https://arxiv.org/abs/2402.06390)] [[code](https://github.com/quereste/deepfake-for-the-good)]
 
 **2023**
 
 - [2023] **DiffSwap: High-Fidelity and Controllable Face Swapping via 3D-Aware Masked Diffusion** *Wenliang Zhao et al.* [[paper](https://doi.org/10.1109/cvpr52729.2023.00828)] [[code](https://github.com/wl-zhao/DiffSwap)]
 - [2023] **FaceDancer: Pose- and Occlusion-Aware High Fidelity Face Swapping** *Felix Rosberg et al.* [[paper](https://doi.org/10.1109/wacv56688.2023.00345)] [[code](https://github.com/felixrosberg/FaceDancer)]
-- [2023] **inswapper: Face Swapping Model** *InsightFace* [[paper](https://github.com/deepinsight/insightface)]
+
+**2022**
+
+- [2022] **inswapper: Face Swapping Model** *InsightFace* [[paper](https://github.com/deepinsight/insightface)]
 
 **2021**
 
-- [2021] **Hififace: 3d shape and semantic prior guided high fidelity face swapping** *Yuhan Wang et al.* [[paper](https://arxiv.org/abs/2106.09965)]
+- [2021] **HifiFace: 3D shape and semantic prior guided high fidelity face swapping** *Yuhan Wang et al.* [[paper](https://arxiv.org/abs/2106.09965)]
 
 **2020**
 
@@ -216,12 +219,12 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2025**
 
-- [2025] **Diffusionact: Controllable diffusion autoencoder for one-shot face reenactment** *Stella Bounareli et al.* [[paper](https://doi.org/10.1109/fg61629.2025.11099159)]
+- [2025] **DiffusionAct: Controllable diffusion autoencoder for one-shot face reenactment** *Stella Bounareli et al.* [[paper](https://doi.org/10.1109/fg61629.2025.11099159)]
 
 **2024**
 
-- [2024] **Emoportraits: Emotion-enhanced multimodal one-shot head avatars** *Nikita Drobyshev et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00812)] [[code](https://github.com/neeek2303/EMOPortraits)]
-- [2024] **Liveportrait: Efficient portrait animation with stitching and retargeting control** *Jianzhu Guo et al.* [[paper](https://arxiv.org/abs/2407.03168)] [[code](https://github.com/KlingAIResearch/LivePortrait)]
+- [2024] **EMOPortraits: Emotion-enhanced multimodal one-shot head avatars** *Nikita Drobyshev et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00812)] [[code](https://github.com/neeek2303/EMOPortraits)]
+- [2024] **LivePortrait: Efficient portrait animation with stitching and retargeting control** *Jianzhu Guo et al.* [[paper](https://arxiv.org/abs/2407.03168)] [[code](https://github.com/KlingAIResearch/LivePortrait)]
 
 **2022**
 
@@ -249,27 +252,27 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2025**
 
-- [2025] **Echomimic: Lifelike audio-driven portrait animations through editable landmark conditions** *Zhiyuan Chen et al.* [[paper](https://doi.org/10.1609/aaai.v39i3.32241)] [[code](https://github.com/antgroup/echomimic)]
+- [2025] **EchoMimic: Lifelike audio-driven portrait animations through editable landmark conditions** *Zhiyuan Chen et al.* [[paper](https://doi.org/10.1609/aaai.v39i3.32241)] [[code](https://github.com/antgroup/echomimic)]
 - [2025] **Hallo3: Highly dynamic and realistic portrait image animation with video diffusion transformer** *Jiahao Cui et al.* [[paper](https://doi.org/10.1109/cvpr52734.2025.01964)] [[code](https://github.com/fudan-generative-vision/hallo3)]
 
 **2024**
 
-- [2024] **AniPortrait: Audio-Driven Synthesis of Photorealistic Portrait Animations** *Huawei Wei et al.* [[paper](https://arxiv.org/abs/2403.17694)] [[code](https://github.com/Zejun-Yang/AniPortrait)]
-- [2024] **Emo: Emote portrait alive generating expressive portrait videos with audio2video diffusion model under weak conditions** *Linrui Tian et al.* [[paper](https://doi.org/10.1007/978-3-031-73010-8_15)]
-- [2024] **Gaussiantalker: Real-time talking head synthesis with 3d gaussian splatting** *Kyusun Cho et al.* [[paper](https://doi.org/10.1145/3664647.3681627)] [[code](https://github.com/cvlab-kaist/GaussianTalker)]
+- [2024] **AniPortrait: Audio-Driven Synthesis of Photorealistic Portrait Animation** *Huawei Wei et al.* [[paper](https://arxiv.org/abs/2403.17694)] [[code](https://github.com/Zejun-Yang/AniPortrait)]
+- [2024] **EMO: Emote portrait alive generating expressive portrait videos with Audio2Video diffusion model under weak conditions** *Linrui Tian et al.* [[paper](https://doi.org/10.1007/978-3-031-73010-8_15)]
+- [2024] **GaussianTalker: Real-time talking head synthesis with 3D Gaussian splatting** *Kyusun Cho et al.* [[paper](https://doi.org/10.1145/3664647.3681627)] [[code](https://github.com/cvlab-kaist/GaussianTalker)]
 - [2024] **Hallo: Hierarchical audio-driven visual synthesis for portrait image animation** *Mingwang Xu et al.* [[paper](https://arxiv.org/abs/2406.08801)] [[code](https://github.com/fudan-generative-vision/hallo)]
-- [2024] **V-express: Conditional dropout for progressive training of portrait video generation** *Cong Wang et al.* [[paper](https://arxiv.org/abs/2406.02511)] [[code](https://github.com/tencent-ailab/V-Express)]
-- [2024] **Vasa-1: Lifelike audio-driven talking faces generated in real time** *Sicheng Xu et al.* [[paper](https://arxiv.org/abs/2404.10667)]
+- [2024] **V-Express: Conditional dropout for progressive training of portrait video generation** *Cong Wang et al.* [[paper](https://arxiv.org/abs/2406.02511)] [[code](https://github.com/tencent-ailab/V-Express)]
+- [2024] **VASA-1: Lifelike audio-driven talking faces generated in real time** *Sicheng Xu et al.* [[paper](https://arxiv.org/abs/2404.10667)]
 
 **2023**
 
 - [2023] **Efficient Region-Aware Neural Radiance Fields for High-Fidelity Talking Portrait Synthesis** *Jiahe Li et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.00696)] [[code](https://github.com/Fictionarry/ER-NeRF)]
 - [2023] **GeneFace++: Generalized and Stable Real-Time Audio-Driven 3D Talking Face Generation** *Zhenhui Ye et al.* [[paper](https://arxiv.org/abs/2305.00787)] [[code](https://github.com/yerfor/GeneFacePlusPlus)]
-- [2023] **Sadtalker: Learning realistic 3d motion coefficients for stylized audio-driven single image talking face animation** *Wenxuan Zhang et al.* [[paper](https://doi.org/10.1109/cvpr52729.2023.00836)] [[code](https://github.com/OpenTalker/SadTalker)]
+- [2023] **SadTalker: Learning realistic 3D motion coefficients for stylized audio-driven single image talking face animation** *Wenxuan Zhang et al.* [[paper](https://doi.org/10.1109/cvpr52729.2023.00836)] [[code](https://github.com/OpenTalker/SadTalker)]
 
 **2021**
 
-- [2021] **Ad-nerf: Audio driven neural radiance fields for talking head synthesis** *Yudong Guo et al.* [[paper](https://doi.org/10.1109/iccv48922.2021.00573)] [[code](https://github.com/YudongGuo/AD-NeRF)]
+- [2021] **AD-NeRF: Audio driven neural radiance fields for talking head synthesis** *Yudong Guo et al.* [[paper](https://doi.org/10.1109/iccv48922.2021.00573)] [[code](https://github.com/YudongGuo/AD-NeRF)]
 - [2021] **Audio2Head: Audio-driven One-shot Talking-head Generation with Natural Head Motion** *Suzhen Wang et al.* [[paper](https://doi.org/10.24963/ijcai.2021/152)] [[code](https://github.com/wangsuzhen/Audio2Head)]
 
 **2020**
@@ -285,11 +288,11 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2024**
 
-- [2024] **Diff2Lip: Audio Conditioned Diffusion Models for Lip-Synchronization** *Rudrabha Mukhopadhyay et al.* [[paper](https://arxiv.org/abs/2308.09716)] [[code](https://github.com/soumik-kanad/diff2lip)]
+- [2024] **Diff2Lip: Audio Conditioned Diffusion Models for Lip-Synchronization** *Soumik Mukhopadhyay et al.* [[paper](https://arxiv.org/abs/2308.09716)] [[code](https://github.com/soumik-kanad/diff2lip)]
 
 **2022**
 
-- [2022] **Videoretalking: Audio-based lip synchronization for talking head video editing in the wild** *Kun Cheng et al.* [[paper](https://doi.org/10.1145/3550469.3555399)] [[code](https://github.com/OpenTalker/video-retalking)]
+- [2022] **VideoReTalking: Audio-based lip synchronization for talking head video editing in the wild** *Kun Cheng et al.* [[paper](https://doi.org/10.1145/3550469.3555399)] [[code](https://github.com/OpenTalker/video-retalking)]
 
 **2020**
 
@@ -304,8 +307,8 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2024**
 
-- [2024] **Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Character Animation** *Li Hu et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00779)]
-- [2024] **Magicanimate: Temporally consistent human image animation using diffusion model** *Zhongcong Xu et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00147)] [[code](https://github.com/magic-research/magic-animate)]
+- [2024] **Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Character Animation** *Li Hu* [[paper](https://doi.org/10.1109/cvpr52733.2024.00779)]
+- [2024] **MagicAnimate: Temporally consistent human image animation using diffusion model** *Zhongcong Xu et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00147)] [[code](https://github.com/magic-research/magic-animate)]
 
 **2019**
 
@@ -320,12 +323,12 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2025**
 
-- [2025] **Unianimate: Taming unified video diffusion models for consistent human image animation** *Xiang Wang et al.* [[paper](https://doi.org/10.1007/s11432-024-4592-3)] [[code](https://github.com/ali-vilab/UniAnimate)]
+- [2025] **UniAnimate: Taming unified video diffusion models for consistent human image animation** *Xiang Wang et al.* [[paper](https://doi.org/10.1007/s11432-024-4592-3)] [[code](https://github.com/ali-vilab/UniAnimate)]
 
 **2024**
 
-- [2024] **Champ: Controllable and consistent human image animation with 3d parametric guidance** *Shenhao Zhu et al.* [[paper](https://doi.org/10.1007/978-3-031-73001-6_9)] [[code](https://github.com/fudan-generative-vision/champ)]
-- [2024] **Disco: Disentangled control for realistic human dance generation** *Tan Wang et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00891)] [[code](https://github.com/Wangt-CN/DisCo)]
+- [2024] **Champ: Controllable and consistent human image animation with 3D parametric guidance** *Shenhao Zhu et al.* [[paper](https://doi.org/10.1007/978-3-031-73001-6_9)] [[code](https://github.com/fudan-generative-vision/champ)]
+- [2024] **DisCo: Disentangled control for realistic human dance generation** *Tan Wang et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00891)] [[code](https://github.com/Wangt-CN/DisCo)]
 
 </details>
 
@@ -345,7 +348,7 @@ Section 3, organized by manipulation target, because the target determines what 
 **2024**
 
 - [2024] **CosyVoice 2: Scalable Streaming Speech Synthesis with Large Language Models** *Zhihao Du et al.* [[paper](https://arxiv.org/abs/2412.10117)] [[code](https://github.com/QwenAudio/CosyVoice)]
-- [2024] **Naturalspeech 2: Latent diffusion models are natural and zero-shot speech and singing synthesizers** *Kai Shen et al.* [[paper](https://arxiv.org/abs/2304.09116)]
+- [2024] **NaturalSpeech 2: Latent diffusion models are natural and zero-shot speech and singing synthesizers** *Kai Shen et al.* [[paper](https://arxiv.org/abs/2304.09116)]
 
 **2023**
 
@@ -353,7 +356,7 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2022**
 
-- [2022] **Yourtts: Towards zero-shot multi-speaker tts and zero-shot voice conversion for everyone** *Edresson Casanova et al.* [[paper](https://arxiv.org/abs/2112.02418)] [[code](https://github.com/Edresson/YourTTS)]
+- [2022] **YourTTS: Towards zero-shot multi-speaker TTS and zero-shot voice conversion for everyone** *Edresson Casanova et al.* [[paper](https://arxiv.org/abs/2112.02418)] [[code](https://github.com/Edresson/YourTTS)]
 
 **2018**
 
@@ -368,11 +371,11 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2024**
 
-- [2024] **Speechx: Neural codec language model as a versatile speech transformer** *Xiaofei Wang et al.* [[paper](https://doi.org/10.1109/taslp.2024.3419418)]
+- [2024] **SpeechX: Neural codec language model as a versatile speech transformer** *Xiaofei Wang et al.* [[paper](https://doi.org/10.1109/taslp.2024.3419418)]
 
 **2023**
 
-- [2023] **Freevc: Towards high-quality text-free one-shot voice conversion** *Jingyi Li et al.* [[paper](https://doi.org/10.1109/icassp49357.2023.10095191)] [[code](https://github.com/OlaWod/FreeVC)]
+- [2023] **FreeVC: Towards high-quality text-free one-shot voice conversion** *Jingyi Li et al.* [[paper](https://doi.org/10.1109/icassp49357.2023.10095191)] [[code](https://github.com/OlaWod/FreeVC)]
 - [2023] **Voicebox: Text-guided multilingual universal speech generation at scale** *Matthew Le et al.* [[paper](https://arxiv.org/abs/2306.15687)]
 
 **2021**
@@ -381,7 +384,7 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2019**
 
-- [2019] **Autovc: Zero-shot voice style transfer with only autoencoder loss** *Kaizhi Qian et al.* [[paper](https://arxiv.org/abs/1905.05879)] [[code](https://github.com/auspicious3000/autovc)]
+- [2019] **AutoVC: Zero-shot voice style transfer with only autoencoder loss** *Kaizhi Qian et al.* [[paper](https://arxiv.org/abs/1905.05879)] [[code](https://github.com/auspicious3000/autovc)]
 
 </details>
 
@@ -392,7 +395,7 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2026**
 
-- [2026] **Generate videos with Veo 3.1 in Gemini API** *Google* [[paper](https://ai.google.dev/gemini-api/docs/video)]
+- [2026] **Generate videos with Veo 3.1 in Gemini API** *Google* [[paper](https://web.archive.org/web/20260605163853/https://ai.google.dev/gemini-api/docs/video)]
 
 **2025**
 
@@ -401,11 +404,11 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2024**
 
-- [2024] **Animatediff: Animate your personalized text-to-image diffusion models without specific tuning** *Yuwei Guo et al.* [[paper](https://arxiv.org/abs/2307.04725)] [[code](https://github.com/guoyww/AnimateDiff)]
-- [2024] **Cogvideox: Text-to-video diffusion models with an expert transformer** *Zhuoyi Yang et al.* [[paper](https://arxiv.org/abs/2408.06072)] [[code](https://github.com/zai-org/CogVideo)]
-- [2024] **Gen-3 Alpha** *Runway* [[paper](https://runwayml.com/research/gen-3-alpha)]
-- [2024] **Hunyuanvideo: A systematic framework for large video generative models** *Weijie Kong et al.* [[paper](https://arxiv.org/abs/2412.03603)] [[code](https://github.com/Tencent-Hunyuan/HunyuanVideo)]
-- [2024] **Ltx-video: Realtime video latent diffusion** *Yoav HaCohen et al.* [[paper](https://arxiv.org/abs/2501.00103)] [[code](https://github.com/Lightricks/LTX-Video)]
+- [2024] **AnimateDiff: Animate your personalized text-to-image diffusion models without specific tuning** *Yuwei Guo et al.* [[paper](https://arxiv.org/abs/2307.04725)] [[code](https://github.com/guoyww/AnimateDiff)]
+- [2024] **CogVideoX: Text-to-video diffusion models with an expert transformer** *Zhuoyi Yang et al.* [[paper](https://arxiv.org/abs/2408.06072)] [[code](https://github.com/zai-org/CogVideo)]
+- [2024] **Gen-3 Alpha** *Runway* [[paper](https://runwayml.com/research/introducing-gen-3-alpha)]
+- [2024] **HunyuanVideo: A systematic framework for large video generative models** *Weijie Kong et al.* [[paper](https://arxiv.org/abs/2412.03603)] [[code](https://github.com/Tencent-Hunyuan/HunyuanVideo)]
+- [2024] **LTX-Video: Realtime video latent diffusion** *Yoav HaCohen et al.* [[paper](https://arxiv.org/abs/2501.00103)] [[code](https://github.com/Lightricks/LTX-Video)]
 - [2024] **Lumiere: A space-time diffusion model for video generation** *Omer Bar-Tal et al.* [[paper](https://doi.org/10.1145/3680528.3687614)]
 - [2024] **Movie Gen: A Cast of Media Foundation Models** *Adam Polyak et al.* [[paper](https://arxiv.org/abs/2410.13720)]
 - [2024] **Open-Sora: Democratizing Efficient Video Production for All** *HPC-AI Tech* [[paper](https://github.com/hpcaitech/Open-Sora)]
@@ -427,7 +430,7 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2023**
 
-- [2023] **Stable video diffusion: Scaling latent video diffusion models to large datasets** *Andreas Blattmann et al.* [[paper](https://arxiv.org/abs/2311.15127)] [[code](https://github.com/Stability-AI/generative-models)]
+- [2023] **Stable Video Diffusion: Scaling latent video diffusion models to large datasets** *Andreas Blattmann et al.* [[paper](https://arxiv.org/abs/2311.15127)] [[code](https://github.com/Stability-AI/generative-models)]
 
 </details>
 
@@ -438,16 +441,16 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2025**
 
-- [2025] **Vace: All-in-one video creation and editing** *Zeyinzi Jiang et al.* [[paper](https://doi.org/10.1109/iccv51701.2025.01597)] [[code](https://github.com/ali-vilab/VACE)]
+- [2025] **VACE: All-in-one video creation and editing** *Zeyinzi Jiang et al.* [[paper](https://doi.org/10.1109/iccv51701.2025.01597)] [[code](https://github.com/ali-vilab/VACE)]
 
 **2024**
 
-- [2024] **Instructvid2vid: Controllable video editing with natural language instructions** *Bosheng Qin et al.* [[paper](https://doi.org/10.1109/icme57554.2024.10687529)]
+- [2024] **InstructVid2Vid: Controllable video editing with natural language instructions** *Bosheng Qin et al.* [[paper](https://doi.org/10.1109/icme57554.2024.10687529)]
 - [2024] **Pika 2.0** *Pika Labs* [[paper](https://pika.art/)]
 
 **2023**
 
-- [2023] **Propainter: Improving propagation and transformer for video inpainting** *Shangchen Zhou et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.00961)] [[code](https://github.com/sczhou/ProPainter)]
+- [2023] **ProPainter: Improving propagation and transformer for video inpainting** *Shangchen Zhou et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.00961)] [[code](https://github.com/sczhou/ProPainter)]
 
 </details>
 
@@ -480,11 +483,11 @@ Section 3, organized by manipulation target, because the target determines what 
 
 **2024**
 
-- [2024] **Instantid: Zero-shot identity-preserving generation in seconds** *Qixun Wang et al.* [[paper](https://arxiv.org/abs/2401.07519)] [[code](https://github.com/instantX-research/InstantID)]
+- [2024] **InstantID: Zero-shot identity-preserving generation in seconds** *Qixun Wang et al.* [[paper](https://arxiv.org/abs/2401.07519)] [[code](https://github.com/instantX-research/InstantID)]
 
 **2023**
 
-- [2023] **Ip-adapter: Text compatible image prompt adapter for text-to-image diffusion models** *Hu Ye et al.* [[paper](https://arxiv.org/abs/2308.06721)] [[code](https://github.com/tencent-ailab/IP-Adapter)]
+- [2023] **IP-Adapter: Text compatible image prompt adapter for text-to-image diffusion models** *Hu Ye et al.* [[paper](https://arxiv.org/abs/2308.06721)] [[code](https://github.com/tencent-ailab/IP-Adapter)]
 
 </details>
 
@@ -505,7 +508,7 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 
 **2024**
 
-- [2024] **Aeroblade: Training-free detection of latent diffusion images using autoencoder reconstruction error** *Jonas Ricker et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00872)] [[code](https://github.com/jonasricker/aeroblade)]
+- [2024] **AEROBLADE: Training-free detection of latent diffusion images using autoencoder reconstruction error** *Jonas Ricker et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00872)] [[code](https://github.com/jonasricker/aeroblade)]
 
 **2023**
 
@@ -514,17 +517,17 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 
 **2021**
 
-- [2021] **Id-reveal: Identity-aware deepfake video detection** *Davide Cozzolino et al.* [[paper](https://doi.org/10.1109/iccv48922.2021.01483)] [[code](https://github.com/grip-unina/id-reveal)]
+- [2021] **ID-Reveal: Identity-aware DeepFake video detection** *Davide Cozzolino et al.* [[paper](https://doi.org/10.1109/iccv48922.2021.01483)] [[code](https://github.com/grip-unina/id-reveal)]
 - [2021] **Lips don't lie: A generalisable and robust approach to face forgery detection** *Alexandros Haliassos et al.* [[paper](https://doi.org/10.1109/cvpr46437.2021.00500)] [[code](https://github.com/ahaliassos/LipForensics)]
 
 **2020**
 
-- [2020] **Face x-ray for more general face forgery detection** *Lingzhi Li et al.* [[paper](https://doi.org/10.1109/cvpr42600.2020.00505)]
-- [2020] **Watch your up-convolution: Cnn based generative deep neural networks are failing to reproduce spectral distributions** *Ricard Durall et al.* [[paper](https://doi.org/10.1109/cvpr42600.2020.00791)] [[code](https://github.com/cc-hpc-itwm/UpConv)]
+- [2020] **Face X-ray for more general face forgery detection** *Lingzhi Li et al.* [[paper](https://doi.org/10.1109/cvpr42600.2020.00505)]
+- [2020] **Watch your up-convolution: CNN based generative deep neural networks are failing to reproduce spectral distributions** *Ricard Durall et al.* [[paper](https://doi.org/10.1109/cvpr42600.2020.00791)] [[code](https://github.com/cc-hpc-itwm/UpConv)]
 
 **2018**
 
-- [2018] **In Ictu Oculi: Exposing AI Generated Fake Face Videos by Detecting Eye Blinking** *Yuezun Li et al.* [[paper](https://arxiv.org/abs/1806.02877)] [[code](https://github.com/yuezunli/WIFS2018_In_Ictu_Oculi)]
+- [2018] **In Ictu Oculi: Exposing AI Created Fake Videos by Detecting Eye Blinking** *Yuezun Li et al.* [[paper](https://doi.org/10.1109/wifs.2018.8630787)] [[code](https://github.com/yuezunli/WIFS2018_In_Ictu_Oculi)]
 
 </details>
 
@@ -544,16 +547,16 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 
 **2024**
 
-- [2024] **Audio deepfake detection with self-supervised xls-r and sls classifier** *Qishan Zhang et al.* [[paper](https://doi.org/10.1145/3664647.3681345)] [[code](https://github.com/QiShanZhang/SLSforASVspoof-2021-DF)]
+- [2024] **Audio deepfake detection with self-supervised XLS-R and SLS classifier** *Qishan Zhang et al.* [[paper](https://doi.org/10.1145/3664647.3681345)] [[code](https://github.com/QiShanZhang/SLSforASVspoof-2021-DF)]
 
 **2022**
 
-- [2022] **Aasist: Audio anti-spoofing using integrated spectro-temporal graph attention networks** *Jee-weon Jung et al.* [[paper](https://doi.org/10.1109/icassp43922.2022.9747766)] [[code](https://github.com/clovaai/aasist)]
+- [2022] **AASIST: Audio anti-spoofing using integrated spectro-temporal graph attention networks** *Jee-weon Jung et al.* [[paper](https://doi.org/10.1109/icassp43922.2022.9747766)] [[code](https://github.com/clovaai/aasist)]
 - [2022] **Does audio deepfake detection generalize?** *Nicolas M Müller et al.* [[paper](https://arxiv.org/abs/2203.16263)]
 
 **2021**
 
-- [2021] **End-to-end anti-spoofing with rawnet2** *Hemlata Tak et al.* [[paper](https://doi.org/10.1109/icassp39728.2021.9414234)] [[code](https://github.com/eurecom-asp/rawnet2-antispoofing)]
+- [2021] **End-to-end anti-spoofing with RawNet2** *Hemlata Tak et al.* [[paper](https://doi.org/10.1109/icassp39728.2021.9414234)] [[code](https://github.com/eurecom-asp/rawnet2-antispoofing)]
 
 </details>
 
@@ -564,12 +567,12 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 
 **2024**
 
-- [2024] **Laa-net: Localized artifact attention network for quality-agnostic and generalizable deepfake detection** *Dat Nguyen et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.01647)] [[code](https://github.com/10Ring/LAA-Net)]
+- [2024] **LAA-Net: Localized artifact attention network for quality-agnostic and generalizable deepfake detection** *Dat Nguyen et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.01647)] [[code](https://github.com/10Ring/LAA-Net)]
 
 **2023**
 
-- [2023] **Seeable: Soft discrepancies and bounded contrastive learning for exposing deepfakes** *Nicolas Larue et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.01921)] [[code](https://github.com/anonymous-author-sub/seeable)]
-- [2023] **Ucf: Uncovering common features for generalizable deepfake detection** *Zhiyuan Yan et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.02048)] [[code](https://github.com/SCLBD/DeepfakeBench)]
+- [2023] **SeeABLE: Soft discrepancies and bounded contrastive learning for exposing deepfakes** *Nicolas Larue et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.01921)] [[code](https://github.com/anonymous-author-sub/seeable)]
+- [2023] **UCF: Uncovering common features for generalizable deepfake detection** *Zhiyuan Yan et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.02048)] [[code](https://github.com/SCLBD/DeepfakeBench)]
 
 **2022**
 
@@ -588,7 +591,7 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 
 **2019**
 
-- [2019] **Faceforensics++: Learning to detect manipulated facial images** *Andreas Rossler et al.* [[paper](https://doi.org/10.1109/iccv.2019.00009)] [[code](https://github.com/ondyari/FaceForensics)]
+- [2019] **FaceForensics++: Learning to detect manipulated facial images** *Andreas Rossler et al.* [[paper](https://doi.org/10.1109/iccv.2019.00009)] [[code](https://github.com/ondyari/FaceForensics)]
 - [2019] **Use of a capsule network to detect fake images and videos** *Huy H Nguyen et al.* [[paper](https://arxiv.org/abs/1910.12467)] [[code](https://github.com/nii-yamagishilab/Capsule-Forensics-v2)]
 
 </details>
@@ -598,11 +601,14 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 
 > Broader evidence than frame-level CNNs, but distribution shift to unseen forgery types remains (`A3`).
 
+**2026**
+
+- [2026] **MoE-FFD: Mixture of experts for generalized and parameter-efficient face forgery detection** *Chenqi Kong et al.* [[paper](https://doi.org/10.1109/tdsc.2025.3604443)] [[code](https://github.com/LoveSiameseCat/MoE-FFD)]
+
 **2025**
 
-- [2025] **Deepfake-adapter: Dual-level adapter for deepfake detection** *Rui Shao et al.* [[paper](https://doi.org/10.1007/s11263-024-02274-6)] [[code](https://github.com/rshaojimmy/DeepFake-Adapter)]
-- [2025] **Detecting ai-generated video via frame consistency** *Long Ma et al.* [[paper](https://doi.org/10.1109/icme59968.2025.11210049)] [[code](https://github.com/LongMa-2025/DeCoF)]
-- [2025] **Moe-ffd: Mixture of experts for generalized and parameter-efficient face forgery detection** *Chenqi Kong et al.* [[paper](https://doi.org/10.1109/tdsc.2025.3604443)] [[code](https://github.com/LoveSiameseCat/MoE-FFD)]
+- [2025] **DeepFake-Adapter: Dual-level adapter for DeepFake detection** *Rui Shao et al.* [[paper](https://doi.org/10.1007/s11263-024-02274-6)] [[code](https://github.com/rshaojimmy/DeepFake-Adapter)]
+- [2025] **Detecting AI-generated video via frame consistency** *Long Ma et al.* [[paper](https://doi.org/10.1109/icme59968.2025.11210049)] [[code](https://github.com/LongMa-2025/DeCoF)]
 
 **2024**
 
@@ -611,8 +617,8 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 
 **2023**
 
-- [2023] **Altfreezing for more general video face forgery detection** *Zhendong Wang et al.* [[paper](https://doi.org/10.1109/cvpr52729.2023.00402)] [[code](https://github.com/ZhendongWang6/AltFreezing)]
-- [2023] **Tall: Thumbnail layout for deepfake video detection** *Yuting Xu et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.02071)] [[code](https://github.com/rainy-xu/TALL4Deepfake)]
+- [2023] **AltFreezing for more general video face forgery detection** *Zhendong Wang et al.* [[paper](https://doi.org/10.1109/cvpr52729.2023.00402)] [[code](https://github.com/ZhendongWang6/AltFreezing)]
+- [2023] **TALL: Thumbnail layout for deepfake video detection** *Yuting Xu et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.02071)] [[code](https://github.com/rainy-xu/TALL4Deepfake)]
 
 **2022**
 
@@ -632,18 +638,18 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 
 **2025**
 
-- [2025] **Forensics adapter: Adapting clip for generalizable face forgery detection** *Xinjie Cui et al.* [[paper](https://doi.org/10.1109/cvpr52734.2025.01789)] [[code](https://github.com/OUC-VAS/ForensicsAdapter)]
-- [2025] **Fsfm: A generalizable face security foundation model via self-supervised facial representation learning** *Gaojian Wang et al.* [[paper](https://doi.org/10.1109/cvpr52734.2025.02269)] [[code](https://github.com/wolo-wolo/FSFM-CVPR25)]
-- [2025] **Towards a universal synthetic video detector: From face or background manipulations to fully ai-generated content** *Rohit Kundu et al.* [[paper](https://doi.org/10.1109/cvpr52734.2025.02612)]
+- [2025] **Forensics Adapter: Adapting CLIP for generalizable face forgery detection** *Xinjie Cui et al.* [[paper](https://doi.org/10.1109/cvpr52734.2025.01789)] [[code](https://github.com/OUC-VAS/ForensicsAdapter)]
+- [2025] **FSFM: A generalizable face security foundation model via self-supervised facial representation learning** *Gaojian Wang et al.* [[paper](https://doi.org/10.1109/cvpr52734.2025.02269)] [[code](https://github.com/wolo-wolo/FSFM-CVPR25)]
+- [2025] **Towards a universal synthetic video detector: From face or background manipulations to fully AI-generated content** *Rohit Kundu et al.* [[paper](https://doi.org/10.1109/cvpr52734.2025.02612)]
 
 **2024**
 
-- [2024] **Clipping the deception: Adapting vision-language models for universal deepfake detection** *Sohail Ahmed Khan et al.* [[paper](https://doi.org/10.1145/3652583.3658035)] [[code](https://github.com/sohailahmedkhan/CLIPping-the-Deception)]
+- [2024] **CLIPping the deception: Adapting vision-language models for universal deepfake detection** *Sohail Ahmed Khan et al.* [[paper](https://doi.org/10.1145/3652583.3658035)] [[code](https://github.com/sohailahmedkhan/CLIPping-the-Deception)]
 - [2024] **Transcending forgery specificity with latent space augmentation for generalizable deepfake detection** *Zhiyuan Yan et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00858)] [[code](https://github.com/SCLBD/DeepfakeBench)]
 
 **2023**
 
-- [2023] **Marlin: Masked autoencoder for facial video representation learning** *Zhixi Cai et al.* [[paper](https://doi.org/10.1109/cvpr52729.2023.00150)] [[code](https://github.com/ControlNet/MARLIN)]
+- [2023] **MARLIN: Masked autoencoder for facial video representation learning** *Zhixi Cai et al.* [[paper](https://doi.org/10.1109/cvpr52729.2023.00150)] [[code](https://github.com/ControlNet/MARLIN)]
 - [2023] **Towards Universal Fake Image Detectors that Generalize Across Generative Models** *Utkarsh Ojha et al.* [[paper](https://doi.org/10.1109/cvpr52729.2023.02345)] [[code](https://github.com/WisconsinAIVision/UniversalFakeDetect)]
 
 </details>
@@ -660,12 +666,12 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 **2024**
 
 - [2024] **DiMoDif: Discourse modality-information differentiation for audio-visual deepfake detection and localization** *Christos Koutlis et al.* [[paper](https://arxiv.org/abs/2411.10193)] [[code](https://github.com/mever-team/dimodif)]
-- [2024] **Lips are lying: Spotting the temporal inconsistency between audio and visual in lip-syncing deepfakes** *Weifeng Liu et al.* [[paper](https://arxiv.org/abs/2401.15668)] [[code](https://github.com/AaronComo/LipFD)]
+- [2024] **Lips are lying: Spotting the temporal inconsistency between audio and visual in lip-syncing DeepFakes** *Weifeng Liu et al.* [[paper](https://arxiv.org/abs/2401.15668)] [[code](https://github.com/AaronComo/LipFD)]
 - [2024] **On learning multi-modal forgery representation for diffusion generated video detection** *Xiufeng Song et al.* [[paper](https://arxiv.org/abs/2410.23623)] [[code](https://github.com/SparkleXFantasy/MM-Det)]
 
 **2023**
 
-- [2023] **Ummaformer: A universal multimodal-adaptive transformer framework for temporal forgery localization** *Rui Zhang et al.* [[paper](https://doi.org/10.1145/3581783.3613767)] [[code](https://github.com/ymhzyj/UMMAFormer)]
+- [2023] **UMMAFormer: A universal multimodal-adaptive transformer framework for temporal forgery localization** *Rui Zhang et al.* [[paper](https://doi.org/10.1145/3581783.3613767)] [[code](https://github.com/ymhzyj/UMMAFormer)]
 
 **2016**
 
@@ -680,7 +686,7 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 
 **2026**
 
-- [2026] **Demamba: Ai-generated video detection on million-scale genvideo benchmark** *Haoxing Chen et al.* [[paper](https://doi.org/10.1007/s11432-024-4894-0)] [[code](https://github.com/chenhaoxing/DeMamba)]
+- [2026] **DeMamba: AI-generated video detection on million-scale GenVideo benchmark** *Haoxing Chen et al.* [[paper](https://doi.org/10.1007/s11432-024-4894-0)] [[code](https://github.com/chenhaoxing/DeMamba)]
 
 </details>
 
@@ -696,7 +702,7 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 **2025**
 
 - [2025] **Agent4FaceForgery: Multi-Agent LLM Framework for Realistic Face Forgery Detection** *Yingxin Lai et al.* [[paper](https://arxiv.org/abs/2509.12546)]
-- [2025] **Fakeshield: Explainable image forgery detection and localization via multi-modal large language models** *Zhipei Xu et al.* [[paper](https://arxiv.org/abs/2410.02761)] [[code](https://github.com/zhipeixu/FakeShield)]
+- [2025] **FakeShield: Explainable image forgery detection and localization via multi-modal large language models** *Zhipei Xu et al.* [[paper](https://arxiv.org/abs/2410.02761)] [[code](https://github.com/zhipeixu/FakeShield)]
 - [2025] **From Evidence to Verdict: An Agent-Based Forensic Framework for AI-Generated Image Detection** *Mengfei Liang et al.* [[paper](https://arxiv.org/abs/2511.00181)]
 - [2025] **Unlocking the capabilities of large vision-language models for generalizable and explainable deepfake detection** *Peipeng Yu et al.* [[paper](https://arxiv.org/abs/2503.14853)] [[code](https://github.com/botianzhe/LVLM-DFD)]
 
@@ -712,13 +718,13 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 
 > `A3` cannot be removed, only broadened: these strategies cannot guarantee coverage of future generators.
 
-**2022**
+**2023**
 
-- [2022] **Generalization of forgery detection with meta deepfake detection model** *Van-Nhan Tran et al.* [[paper](https://doi.org/10.1109/access.2022.3232290)]
+- [2023] **Generalization of forgery detection with meta deepfake detection model** *Van-Nhan Tran et al.* [[paper](https://doi.org/10.1109/access.2022.3232290)]
 
 **2021**
 
-- [2021] **Cored: Generalizing fake media detection with continual representation using distillation** *Minha Kim et al.* [[paper](https://doi.org/10.1145/3474085.3475535)] [[code](https://github.com/alsgkals2/CoReD)]
+- [2021] **CoReD: Generalizing fake media detection with continual representation using distillation** *Minha Kim et al.* [[paper](https://doi.org/10.1145/3474085.3475535)] [[code](https://github.com/alsgkals2/CoReD)]
 
 </details>
 
@@ -730,7 +736,7 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 **2025**
 
 - [2025] **GANFR: GAN fingerprint removal network for image anti-forensics** *Yihong Lu et al.* [[paper](https://doi.org/10.1016/j.knosys.2025.114134)]
-- [2025] **Image-based prompt injection: Hijacking multimodal llms through visually embedded adversarial instructions** *Neha Nagaraja et al.* [[paper](https://doi.org/10.1109/fllm67465.2025.11391218)]
+- [2025] **Image-based prompt injection: Hijacking multimodal LLMs through visually embedded adversarial instructions** *Neha Nagaraja et al.* [[paper](https://doi.org/10.1109/fllm67465.2025.11391218)]
 
 **2022**
 
@@ -804,7 +810,7 @@ Section 5: what happens to forensic evidence after content enters social media.
 
 **2026**
 
-- [2026] **Content Credentials: C2PA Technical Specification, Version 2.3** *Coalition for Content Provenance et al.* [[spec](https://spec.c2pa.org/specifications/specifications/2.3/specs/C2PA_Specification.html)]
+- [2026] **Content Credentials: C2PA Technical Specification, Version 2.3** *Coalition for Content Provenance and Authenticity* [[spec](https://spec.c2pa.org/specifications/specifications/2.3/specs/C2PA_Specification.html)]
 
 **2025**
 
@@ -814,20 +820,20 @@ Section 5: what happens to forensic evidence after content enters social media.
 
 **2024**
 
-- [2024] **Audiomarkbench: Benchmarking robustness of audio watermarking** *Hongbin Liu et al.* [[paper](https://arxiv.org/abs/2406.06979)] [[code](https://github.com/mileskuo42/AudioMarkBench)]
-- [2024] **Gaussian shading: Provable performance-lossless image watermarking for diffusion models** *Zijin Yang et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.01156)] [[code](https://github.com/bsmhmmlf/Gaussian-Shading)]
-- [2024] **Invisible image watermarks are provably removable using generative ai** *Xuandong Zhao et al.* [[paper](https://arxiv.org/abs/2306.01953)] [[code](https://github.com/XuandongZhao/WatermarkAttacker)]
+- [2024] **AudioMarkBench: Benchmarking robustness of audio watermarking** *Hongbin Liu et al.* [[paper](https://arxiv.org/abs/2406.06979)] [[code](https://github.com/mileskuo42/AudioMarkBench)]
+- [2024] **Gaussian Shading: Provable performance-lossless image watermarking for diffusion models** *Zijin Yang et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.01156)] [[code](https://github.com/bsmhmmlf/Gaussian-Shading)]
+- [2024] **Invisible image watermarks are provably removable using generative AI** *Xuandong Zhao et al.* [[paper](https://arxiv.org/abs/2306.01953)] [[code](https://github.com/XuandongZhao/WatermarkAttacker)]
 - [2024] **Proactive detection of voice cloning with localized watermarking** *Robin San Roman et al.* [[paper](https://arxiv.org/abs/2401.17264)] [[code](https://github.com/facebookresearch/audioseal)]
-- [2024] **Robustness of ai-image detectors: Fundamental limits and practical attacks** *Mehrdad Saberi et al.* [[paper](https://arxiv.org/abs/2310.00076)] [[code](https://github.com/mehrdadsaberi/watermark_robustness)]
-- [2024] **Video seal: Open and efficient video watermarking** *Pierre Fernandez et al.* [[paper](https://arxiv.org/abs/2412.09492)] [[code](https://github.com/facebookresearch/videoseal)]
-- [2024] **Waves: Benchmarking the robustness of image watermarks** *Bang An et al.* [[paper](https://arxiv.org/abs/2401.08573)] [[code](https://github.com/umd-huang-lab/WAVES)]
+- [2024] **Robustness of AI-image detectors: Fundamental limits and practical attacks** *Mehrdad Saberi et al.* [[paper](https://arxiv.org/abs/2310.00076)] [[code](https://github.com/mehrdadsaberi/watermark_robustness)]
+- [2024] **Video Seal: Open and efficient video watermarking** *Pierre Fernandez et al.* [[paper](https://arxiv.org/abs/2412.09492)] [[code](https://github.com/facebookresearch/videoseal)]
+- [2024] **WAVES: Benchmarking the robustness of image watermarks** *Bang An et al.* [[paper](https://arxiv.org/abs/2401.08573)] [[code](https://github.com/umd-huang-lab/WAVES)]
 
 **2023**
 
-- [2023] **Evading watermark based detection of ai-generated content** *Zhengyuan Jiang et al.* [[paper](https://doi.org/10.1145/3576915.3623189)] [[code](https://github.com/zhengyuan-jiang/WEvade)]
-- [2023] **The stable signature: Rooting watermarks in latent diffusion models** *Pierre Fernandez et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.02053)] [[code](https://github.com/facebookresearch/stable_signature)]
-- [2023] **Tree-rings watermarks: Invisible fingerprints for diffusion images** *Yuxin Wen et al.* [[paper](https://doi.org/10.52202/075280-2529)] [[code](https://github.com/YuxinWenRick/tree-ring-watermark)]
-- [2023] **Wavmark: Watermarking for audio generation** *Guangyu Chen et al.* [[paper](https://arxiv.org/abs/2308.12770)] [[code](https://github.com/wavmark/wavmark)]
+- [2023] **Evading watermark based detection of AI-generated content** *Zhengyuan Jiang et al.* [[paper](https://doi.org/10.1145/3576915.3623189)] [[code](https://github.com/zhengyuan-jiang/WEvade)]
+- [2023] **The Stable Signature: Rooting watermarks in latent diffusion models** *Pierre Fernandez et al.* [[paper](https://doi.org/10.1109/iccv51070.2023.02053)] [[code](https://github.com/facebookresearch/stable_signature)]
+- [2023] **Tree-Rings Watermarks: Invisible fingerprints for diffusion images** *Yuxin Wen et al.* [[paper](https://doi.org/10.52202/075280-2529)] [[code](https://github.com/YuxinWenRick/tree-ring-watermark)]
+- [2023] **WavMark: Watermarking for audio generation** *Guangyu Chen et al.* [[paper](https://arxiv.org/abs/2308.12770)] [[code](https://github.com/wavmark/wavmark)]
 
 **2021**
 
@@ -859,7 +865,7 @@ Section 5: what happens to forensic evidence after content enters social media.
 - [2024] **90 Days Until National Assembly Elections: Election Campaigns Using Deepfake Restricted** *National Election Commission of the Republic of Korea* [[spec](https://www.nec.go.kr/site/eng/ex/bbs/View.do?bcIdx=226657&cbIdx=1270)]
 - [2024] **Criminal Code Amendment (Deepfake Sexual Material) Act 2024** *Parliament of Australia* [[spec](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7205)]
 - [2024] **Human performance in detecting deepfakes: A systematic review and meta-analysis of 56 papers** *Alexander Diel et al.* [[paper](https://doi.org/10.1016/j.chbr.2024.100538)]
-- [2024] **Regulation (EU) 2024/1689 Laying Down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act)** *European Parliament et al.* [[spec](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)]
+- [2024] **Regulation (EU) 2024/1689 Laying Down Harmonised Rules on Artificial Intelligence (Artificial Intelligence Act)** *European Parliament and Council of the European Union* [[spec](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)]
 
 **2023**
 
@@ -869,7 +875,7 @@ Section 5: what happens to forensic evidence after content enters social media.
 
 - [2022] **Deepfake detection by human crowds, machines, and machine-informed crowds** *Matthew Groh et al.* [[paper](https://doi.org/10.1073/pnas.2110013119)]
 - [2022] **Provisions on the Administration of Deep Synthesis Internet Information Services** *Cyberspace Administration of China et al.* [[paper](http://www.cac.gov.cn/2022-12/11/c_1672221949318230.htm)]
-- [2022] **Regulation (EU) 2022/2065 on a Single Market for Digital Services (Digital Services Act)** *European Parliament et al.* [[spec](https://eur-lex.europa.eu/eli/reg/2022/2065/oj)]
+- [2022] **Regulation (EU) 2022/2065 on a Single Market for Digital Services (Digital Services Act)** *European Parliament and Council of the European Union* [[spec](https://eur-lex.europa.eu/eli/reg/2022/2065/oj)]
 
 **2017**
 
@@ -889,8 +895,8 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 
 **2026**
 
-- [2026] **Demamba: Ai-generated video detection on million-scale genvideo benchmark** *Haoxing Chen et al.* [[paper](https://doi.org/10.1007/s11432-024-4894-0)] [[code](https://github.com/chenhaoxing/DeMamba)] [[data](https://modelscope.cn/collections/Gen-Video-7de46cd6846f4e)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · 1.21M real / 1.08M fake · V · Binary detection</sub>
-- [2026] **Talkingheadbench: A multi-modal benchmark & analysis of talking-head deepfake detection** *Xinqi Xiong et al.* [[paper](https://doi.org/10.1109/wacv61042.2026.00403)] [[data](https://huggingface.co/datasets/luchaoqi/TalkingHeadBench)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · 2,312 real / 2,994 fake · AV · Binary detection</sub>
+- [2026] **DeMamba: AI-generated video detection on million-scale GenVideo benchmark** *Haoxing Chen et al.* [[paper](https://doi.org/10.1007/s11432-024-4894-0)] [[code](https://github.com/chenhaoxing/DeMamba)] [[data](https://modelscope.cn/collections/Gen-Video-7de46cd6846f4e)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · 1.21M real / 1.08M fake · V · Binary detection</sub>
+- [2026] **TalkingHeadBench: A multi-modal benchmark & analysis of talking-head DeepFake detection** *Xinqi Xiong et al.* [[paper](https://doi.org/10.1109/wacv61042.2026.00403)] [[data](https://huggingface.co/datasets/luchaoqi/TalkingHeadBench)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · 2,312 real / 2,994 fake · AV · Binary detection</sub>
 - [2026] **Your One-Stop Solution for AI-Generated Video Detection** *Long Ma et al.* [[paper](https://arxiv.org/abs/2601.11035)] [[data](https://huggingface.co/datasets/AIGVDBench/AIGVDBench)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · 20K real / 422K fake · V · Detection; cross-generator generalisation</sub>
 
 **2025**
@@ -899,21 +905,21 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 
 **2024**
 
-- [2024] **Df40: Toward next-generation deepfake detection** *Zhiyuan Yan et al.* [[paper](https://arxiv.org/abs/2406.13495)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1–A3` · >1M fake images / >0.1M fake videos · I/V · Detection; manipulation classification</sub>
+- [2024] **DF40: Toward next-generation deepfake detection** *Zhiyuan Yan et al.* [[paper](https://arxiv.org/abs/2406.13495)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1–A3` · >1M fake images / >0.1M fake videos · I/V · Detection; manipulation classification</sub>
 
 **2021**
 
-- [2021] **Forgerynet: A versatile benchmark for comprehensive forgery analysis** *Yinan He et al.* [[paper](https://doi.org/10.1109/cvpr46437.2021.00434)] [[data](https://yinanhe.github.io/projects/forgerynet.html)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1–A3` · uncontrolled `A4` · 2.9M images / 221K videos · I/V · Detection; classification; spatial/temporal localisation</sub>
+- [2021] **ForgeryNet: A versatile benchmark for comprehensive forgery analysis** *Yinan He et al.* [[paper](https://doi.org/10.1109/cvpr46437.2021.00434)] [[data](https://yinanhe.github.io/projects/forgerynet.html)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1–A3` · uncontrolled `A4` · 2.9M images / 221K videos · I/V · Detection; classification; spatial/temporal localisation</sub>
 
 **2020**
 
-- [2020] **Celeb-df: A large-scale challenging dataset for deepfake forensics** *Yuezun Li et al.* [[paper](https://doi.org/10.1109/cvpr42600.2020.00327)] [[data](https://github.com/yuezunli/celeb-deepfakeforensics)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>no factor varies · 590 real / 5,639 fake · V · Binary detection</sub>
-- [2020] **The deepfake detection challenge (dfdc) dataset** *Brian Dolhansky et al.* [[paper](https://arxiv.org/abs/2006.07397)] [[data](https://ai.meta.com/datasets/dfdc/)] [[Kaggle](https://www.kaggle.com/c/deepfake-detection-challenge/data)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A3` · uncontrolled `A2, A4, A5a` · 23,654 real / 104,500 fake · AV · Binary detection</sub>
-- [2020] **Wilddeepfake: A challenging real-world dataset for deepfake detection** *Bojia Zi et al.* [[paper](https://arxiv.org/abs/2101.01456)] [[data](https://huggingface.co/datasets/xingjunm/WildDeepfake)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>uncontrolled `A2–A4` · 3,805 real / 3,509 fake · V · Binary detection</sub>
+- [2020] **Celeb-DF: A large-scale challenging dataset for DeepFake forensics** *Yuezun Li et al.* [[paper](https://doi.org/10.1109/cvpr42600.2020.00327)] [[data](https://github.com/yuezunli/celeb-deepfakeforensics)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>no factor varies · 590 real / 5,639 fake · V · Binary detection</sub>
+- [2020] **The DeepFake detection challenge (DFDC) dataset** *Brian Dolhansky et al.* [[paper](https://arxiv.org/abs/2006.07397)] [[data](https://ai.meta.com/datasets/dfdc/)] [[Kaggle](https://www.kaggle.com/c/deepfake-detection-challenge/data)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A3` · uncontrolled `A2, A4, A5a` · 23,654 real / 104,500 fake · AV · Binary detection</sub>
+- [2020] **WildDeepfake: A challenging real-world dataset for deepfake detection** *Bojia Zi et al.* [[paper](https://arxiv.org/abs/2101.01456)] [[data](https://huggingface.co/datasets/xingjunm/WildDeepfake)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>uncontrolled `A2–A4` · 3,805 real / 3,509 fake · V · Binary detection</sub>
 
 **2019**
 
-- [2019] **Faceforensics++: Learning to detect manipulated facial images** *Andreas Rossler et al.* [[paper](https://doi.org/10.1109/iccv.2019.00009)] [[data](https://github.com/ondyari/FaceForensics)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1, A4` · uncontrolled `A2` · 1,000 real / 4,000 fake · V · Detection; classification; spatial localisation</sub>
+- [2019] **FaceForensics++: Learning to detect manipulated facial images** *Andreas Rossler et al.* [[paper](https://doi.org/10.1109/iccv.2019.00009)] [[data](https://github.com/ondyari/FaceForensics)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1, A4` · uncontrolled `A2` · 1,000 real / 4,000 fake · V · Detection; classification; spatial localisation</sub>
 
 </details>
 
@@ -922,7 +928,7 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 
 **2025**
 
-- [2025] **The codecfake dataset and countermeasures for the universally detection of deepfake audio** *Yuankun Xie et al.* [[paper](https://doi.org/10.1109/taslpro.2025.3525966)] [[data](https://github.com/xieyuankun/Codecfake)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · 132,277 real / 925,939 fake · A · Binary detection</sub>
+- [2025] **The Codecfake dataset and countermeasures for the universally detection of deepfake audio** *Yuankun Xie et al.* [[paper](https://doi.org/10.1109/taslpro.2025.3525966)] [[data](https://github.com/xieyuankun/Codecfake)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · 132,277 real / 925,939 fake · A · Binary detection</sub>
 
 **2024**
 
@@ -930,11 +936,11 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 
 **2023**
 
-- [2023] **Asvspoof 2021: Towards spoofed and deepfake speech detection in the wild** *Xuechen Liu et al.* [[paper](https://arxiv.org/abs/2210.02437)] [[data](https://www.asvspoof.org/index2021.html)] [[Zenodo](https://zenodo.org/records/4835108)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2–A4` · coded as a series · A · Spoof detection; speaker verification</sub>
+- [2023] **ASVspoof 2021: Towards spoofed and deepfake speech detection in the wild** *Xuechen Liu et al.* [[paper](https://arxiv.org/abs/2210.02437)] [[data](https://www.asvspoof.org/index2021.html)] [[Zenodo](https://zenodo.org/records/4835108)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2–A4` · coded as a series · A · Spoof detection; speaker verification</sub>
 
 **2021**
 
-- [2021] **Wavefake: A data set to facilitate audio deepfake detection** *Joel Frank et al.* [[paper](https://arxiv.org/abs/2111.02813)] [[data](https://zenodo.org/record/5642694)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2` · uncontrolled `A3` · 117,985 clips; ~196 h · A · Binary detection</sub>
+- [2021] **WaveFake: A data set to facilitate audio deepfake detection** *Joel Frank et al.* [[paper](https://arxiv.org/abs/2111.02813)] [[data](https://zenodo.org/record/5642694)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2` · uncontrolled `A3` · 117,985 clips; ~196 h · A · Binary detection</sub>
 
 **2020**
 
@@ -951,21 +957,21 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 - [2026] **Beyond face swapping: A diffusion-based digital human benchmark for multimodal deepfake detection** *Jiaxin Liu et al.* [[paper](https://doi.org/10.1109/icassp55912.2026.11462517)] [[data](https://huggingface.co/datasets/cambrain/DigiFakeAV)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A3` · uncontrolled `A2, A4, A5a` · 10K real / 50K fake · AV · Binary detection</sub>
 - [2026] **Mega-MMDF and DeepfakeBench-MM: Benchmarking Multimodal Deepfake Detection Across Diverse Forgery Pipelines** *Kangran Zhao et al.* [[paper](https://arxiv.org/abs/2510.22622)] [[data](https://huggingface.co/datasets/SCLBD/Mega-MMDF)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>not coded in Table 6 · 22 forgery pipelines · AV · Detection; production pipeline labels</sub>
 - [2026] **MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake** *Shaina Raza et al.* [[paper](https://arxiv.org/abs/2611.31301)] [[data](https://huggingface.co/datasets/vector-institute/Mozaic)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>not coded in Table 6 · 137,745 clips · AV · Separate audio and video labels; manipulation type; identity verification; explanation</sub>
-- [2026] **The deepspeak dataset** *Sarah Barrington et al.* [[paper](https://arxiv.org/abs/2408.05366)] [[data v2](https://huggingface.co/datasets/faridlab/deepspeak_v2)] [[data v1](https://huggingface.co/datasets/faridlab/deepspeak_v1)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1, A3` · uncontrolled `A2, A5a` · 16,043 real / 14,005 fake; >100 h · AV · Binary detection</sub>
+- [2026] **The DeepSpeak dataset** *Sarah Barrington et al.* [[paper](https://arxiv.org/abs/2408.05366)] [[data v2](https://huggingface.co/datasets/faridlab/deepspeak_v2)] [[data v1](https://huggingface.co/datasets/faridlab/deepspeak_v1)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1, A3` · uncontrolled `A2, A5a` · 16,043 real / 14,005 fake; >100 h · AV · Binary detection</sub>
 
 **2025**
 
-- [2025] **Av-deepfake1m++: A large-scale audio-visual deepfake benchmark with real-world perturbations** *Zhixi Cai et al.* [[paper](https://doi.org/10.1145/3746027.3761979)] [[data](https://huggingface.co/datasets/ControlNet/AV-Deepfake1M-PlusPlus)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1–A3, A5a` · uncontrolled `A4` · 1.15M / 2.05M videos · AV · Detection; temporal localisation</sub>
-- [2025] **Mavos-dd: Multilingual audio-video open-set deepfake detection benchmark** *Florinel-Alin Croitoru et al.* [[paper](https://arxiv.org/abs/2505.11109)] [[data](https://huggingface.co/datasets/unibuc-cs/MAVOS-DD)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1–A3` · uncontrolled `A4` · 25,195 real / 35,169 fake; 252.5 h · AV · Detection; open-set generalisation</sub>
+- [2025] **AV-Deepfake1M++: A large-scale audio-visual deepfake benchmark with real-world perturbations** *Zhixi Cai et al.* [[paper](https://doi.org/10.1145/3746027.3761979)] [[data](https://huggingface.co/datasets/ControlNet/AV-Deepfake1M-PlusPlus)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1–A3, A5a` · uncontrolled `A4` · 1.15M / 2.05M videos · AV · Detection; temporal localisation</sub>
+- [2025] **MAVOS-DD: Multilingual audio-video open-set deepfake detection benchmark** *Florinel-Alin Croitoru et al.* [[paper](https://arxiv.org/abs/2505.11109)] [[data](https://huggingface.co/datasets/unibuc-cs/MAVOS-DD)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1–A3` · uncontrolled `A4` · 25,195 real / 35,169 fake; 252.5 h · AV · Detection; open-set generalisation</sub>
 
 **2024**
 
 - [2024] **AV-Deepfake1M: A large-scale LLM-driven audio-visual deepfake dataset** *Zhixi Cai et al.* [[paper](https://doi.org/10.1145/3664647.3680795)] [[data](https://huggingface.co/datasets/ControlNet/AV-Deepfake1M)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1–A3, A5a` · uncontrolled `A4` · 1.15M / 2.05M videos · AV · Detection; temporal localisation</sub>
-- [2024] **Lips are lying: Spotting the temporal inconsistency between audio and visual in lip-syncing deepfakes** *Weifeng Liu et al.* [[paper](https://arxiv.org/abs/2401.15668)] [[data](https://github.com/AaronComo/LipFD)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>uncontrolled `A2–A4` · Up to 340K AV samples · AV · Lip-sync detection</sub>
+- [2024] **Lips are lying: Spotting the temporal inconsistency between audio and visual in lip-syncing DeepFakes** *Weifeng Liu et al.* [[paper](https://arxiv.org/abs/2401.15668)] [[data](https://github.com/AaronComo/LipFD)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>uncontrolled `A2–A4` · Up to 340K AV samples · AV · Lip-sync detection</sub>
 
 **2022**
 
-- [2022] **Do you really mean that? content driven audio-visual deepfake dataset and multimodal method for temporal forgery localization** *Zhixi Cai et al.* [[paper](https://doi.org/10.1109/dicta56598.2022.10034605)] [[data](https://huggingface.co/datasets/ControlNet/LAV-DF)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1, A3, A5a` · 36,431 real / 99,873 fake · AV · Detection; temporal localisation</sub>
+- [2022] **Do you really mean that? Content driven audio-visual deepfake dataset and multimodal method for temporal forgery localization** *Zhixi Cai et al.* [[paper](https://doi.org/10.1109/dicta56598.2022.10034605)] [[data](https://huggingface.co/datasets/ControlNet/LAV-DF)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1, A3, A5a` · 36,431 real / 99,873 fake · AV · Detection; temporal localisation</sub>
 
 **2021**
 
@@ -978,11 +984,11 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 
 **2026**
 
-- [2026] **OMNI-fake: benchmarking unified multimodal social media deepfake detection** *Tianxiao Li et al.* [[paper](https://arxiv.org/abs/2605.01638)] [[data](https://huggingface.co/datasets/Zlatan-Ye/OmniFake-SET)] [[OOD set](https://huggingface.co/datasets/Zlatan-Ye/OmniFake-OOD)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1, A3` · uncontrolled `A2` · >1M ID / >200K OOD · I/A/V/AV · Detection; localisation; explanation</sub>
+- [2026] **Omni-Fake: benchmarking unified multimodal social media deepfake detection** *Tianxiao Li et al.* [[paper](https://arxiv.org/abs/2605.01638)] [[data](https://huggingface.co/datasets/Zlatan-Ye/OmniFake-SET)] [[OOD set](https://huggingface.co/datasets/Zlatan-Ye/OmniFake-OOD)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1, A3` · uncontrolled `A2` · >1M ID / >200K OOD · I/A/V/AV · Detection; localisation; explanation</sub>
 
 **2025**
 
-- [2025] **Deepfake-eval-2024: A multi-modal in-the-wild benchmark of deepfakes circulated in 2024** *Nuria Alina Chandra et al.* [[paper](https://arxiv.org/abs/2503.02857)] [[data](https://huggingface.co/datasets/nuriachandra/Deepfake-Eval-2024)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>uncontrolled `A1–A5b` · 2,036 V / 1,820 A / 1,975 I · I/A/V · Binary detection</sub>
+- [2025] **Deepfake-Eval-2024: A multi-modal in-the-wild benchmark of deepfakes circulated in 2024** *Nuria Alina Chandra et al.* [[paper](https://arxiv.org/abs/2503.02857)] [[data](https://huggingface.co/datasets/nuriachandra/Deepfake-Eval-2024)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>uncontrolled `A1–A5b` · 2,036 V / 1,820 A / 1,975 I · I/A/V · Binary detection</sub>
 - [2025] **MVAD: A Benchmark Dataset for Multimodal AI-Generated Video-Audio Detection** *Yunfeng Diao et al.* [[paper](https://arxiv.org/abs/2512.00336)] [[data](https://huggingface.co/datasets/mengxuebobo/MVAD)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3, A5a` · uncontrolled `A5b` · 120K · AV · Binary detection</sub>
 
 </details>
@@ -998,27 +1004,27 @@ The prior reviews compared in Table 1.
 
 **2027**
 
+- [2027] **A comprehensive survey on deepfake generation, attack vectors, and detection across visual, audio, audiovisual, and textual modalities** *Swaraj Priyadarsini et al.* [[paper](https://doi.org/10.1016/j.neucom.2026.135918)]
 - [2027] **Deepfake detection in the era of generative AI: a comprehensive survey of visual deepfake detection, generalization, and emerging trends** *Shivani Tufchi et al.* [[paper](https://doi.org/10.1007/s13735-026-00432-9)]
 
 **2026**
 
 - [2026] **A comprehensive review of deepfake detection techniques: From traditional machine learning to advanced deep learning architectures** *Ahmad Raza et al.* [[paper](https://doi.org/10.3390/ai7020068)]
-- [2026] **A comprehensive survey on deepfake generation, attack vectors, and detection across visual, audio, audiovisual, and textual modalities** *Swaraj Priyadarsini et al.* [[paper](https://doi.org/10.1016/j.neucom.2026.135918)]
 - [2026] **DeepFake detection in the AIGC era: A survey, benchmarks, and future perspectives** *Shichuang Xie et al.* [[paper](https://doi.org/10.1016/j.inffus.2025.103740)]
 - [2026] **Deepfake generation and detection: A benchmark and survey** *Gan Pei et al.* [[paper](https://doi.org/10.1145/3801962)]
+- [2026] **Deepfake media generation and detection in the generative AI era: A survey and outlook** *Florinel Alin Croitoru et al.* [[paper](https://doi.org/10.1145/3833867)]
 - [2026] **Deepfakes and Synthetic Media: Generation, Detection, and Governance** *Alexandros Gazis et al.* [[paper](https://arxiv.org/abs/2609.25017)]
 - [2026] **Detecting AI-Generated Video: A Vision-Language Dual-View Survey** *Dylan Xinming Hou et al.* [[paper](https://doi.org/10.18653/v1/2026.findings-acl.1613)]
 - [2026] **Understanding Audiovisual Deepfake Detection: Techniques, Challenges, Human Factors, and Perceptual Insights** *Ammarah Hashmi et al.* [[paper](https://doi.org/10.1109/mci.2026.3656145)]
 
 **2025**
 
-- [2025] **A survey on proactive deepfake defense: Disruption and watermarking** *Hong-Hanh Nguyen-Le et al.* [[paper](https://doi.org/10.36227/techrxiv.175372553.34689335/v1)]
-- [2025] **Survey on ai-generated media detection: From non-mllm to mllm** *Yueying Zou et al.* [[paper](https://arxiv.org/abs/2502.05240)]
+- [2025] **A survey on proactive deepfake defense: Disruption and watermarking** *Hong-Hanh Nguyen-Le et al.* [[paper](https://doi.org/10.1145/3771296)]
+- [2025] **Survey on AI-generated media detection: From non-MLLM to MLLM** *Yueying Zou et al.* [[paper](https://arxiv.org/abs/2502.05240)]
 
 **2024**
 
 - [2024] **Deepfake detection: A comprehensive survey from the reliability perspective** *Tianyi Wang et al.* [[paper](https://doi.org/10.1145/3699710)]
-- [2024] **Deepfake media generation and detection in the generative ai era: A survey and outlook** *Florinel Alin Croitoru et al.* [[paper](https://doi.org/10.1145/3833867)]
 - [2024] **Passive deepfake detection across multi-modalities: A comprehensive survey** *Hong-Hanh Nguyen-Le et al.* [[paper](https://arxiv.org/abs/2411.17911)]
 
 **2022**
