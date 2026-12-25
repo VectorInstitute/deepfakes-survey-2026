@@ -4,11 +4,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Deepfakes in the Foundation-Model Era</title>
-    <meta name="description" content="A survey of 212 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
+    <meta name="description" content="A survey of 242 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
     <meta name="theme-color" content="#ffffff">
     <link rel="canonical" href="https://vectorinstitute.github.io/deepfakes-survey-2026/">
     <meta property="og:title" content="Deepfakes in the Foundation-Model Era">
-    <meta property="og:description" content="A survey of 212 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
+    <meta property="og:description" content="A survey of 242 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://vectorinstitute.github.io/deepfakes-survey-2026/">
     <meta property="og:image" content="https://vectorinstitute.github.io/deepfakes-survey-2026/assets/og.png">
@@ -27,7 +27,7 @@
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
   "headline": "Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle",
-  "description": "A survey of 212 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.",
+  "description": "A survey of 242 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.",
   "datePublished": "2027",
   "url": "https://vectorinstitute.github.io/deepfakes-survey-2026/",
   "sameAs": "https://doi.org/10.2139/ssrn.7761419",
@@ -104,7 +104,7 @@
         <div class="hero-card shell">
           <div class="hero-panel">
             <div class="hero-copy" data-reveal>
-              <p class="eyebrow">Survey · 212 works reviewed</p>
+              <p class="eyebrow">Survey · 242 works reviewed</p>
               <h1><span>Deepfakes in the</span><span>Foundation-Model</span><span><em>Era</em></span></h1>
               <p class="subtitle">A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle</p>
             </div>
@@ -137,21 +137,18 @@
             Deepfake detection is usually measured on curated benchmarks, yet synthetic video often reaches audiences through
             social-media platforms that compress, resize, re-encode, crop, and repost it before downstream detection. The
             practical question is therefore not whether a detector separates real from fake under laboratory conditions, but
-            whether the evidence it depends on still exists at the moment a decision must be made. This survey reviews 212 works
-            on generative audio-video deepfakes across the full lifecycle of creation, platform distribution, detection,
-            provenance, and remediation. We organize the review around five forensic assumptions that detectors implicitly rely
-            on: that a manipulated region leaves a boundary, that a generator leaves a stable fingerprint, that test data resemble
-            training data, that forensic signals survive processing, and that signal-level evidence, within one modality or from
-            independently manipulated modalities, is sufficient. Using these assumptions as a common lens, we present an
-            evidence-based taxonomy of generation methods, review signal-driven, learning-based, reasoning-based, agentic, and
-            adversarially robust detection, and examine provenance mechanisms including content credentials and watermarking
-            alongside emerging disclosure and takedown regulation. We code 49 detectors and 23 benchmarks against these
-            assumptions with a documented scheme. Two findings recur. First, distribution shift is addressed far more often than
-            signal survival: 32 of the detectors are designed and evaluated for unseen data, whereas four are designed and
-            evaluated for processing such as compression. Second, benchmarks show the same imbalance: two label processing
-            conditions, and only two include jointly generated audio-video content, so the effect of joint generation on
-            cross-modal detection is only beginning to be measured. We close with evaluation protocols that report which
-            assumptions a benchmark actually exercises.
+            whether the evidence it depends on still exists at the moment a decision must be made. We review 242 works on
+            audiovisual deepfakes across creation, distribution, detection, provenance, and remediation. We organize the review
+            around five forensic assumptions on which different detectors may rely: that a manipulated region leaves a boundary,
+            that a generator leaves a stable fingerprint, that test data resemble training data, that forensic signals survive
+            processing, and that signal-level evidence, within one modality or from independently manipulated modalities, is
+            sufficient. Using these assumptions as a common lens, we present an evidence-based taxonomy of generation methods,
+            review signal-driven, learning-based, reasoning-based, agentic, and adversarially robust detection, and examine
+            provenance mechanisms including content credentials and watermarking alongside emerging disclosure and takedown
+            regulation. We code 63 detectors and 35 benchmarks against these assumptions. In this sample, 44 detectors meet our
+            design and evaluation criteria for addressing distribution shift and six for robustness to post-processing. Only five
+            meet both sets of criteria. Four benchmarks label processing conditions, and only one explicitly labels jointly
+            generated audio and video. We propose evaluation protocols for testing each assumption.
           </p>
         </div>
       </section>
@@ -203,19 +200,19 @@
           <div class="section-heading split-heading" data-reveal>
             <div>
               <p class="section-kicker">The review</p>
-              <h2>From 1,247 records to 212 works.</h2>
+              <h2>242 works in the synthesis.</h2>
             </div>
-            <p>Eight databases and repositories, January 2017 to August 2026. AI-assisted screening, with eligibility decisions verified by people.</p>
+            <p>Database searches, targeted searches, and citation tracking, January 2017 to December 2026. AI-assisted screening, with eligibility decisions verified by people.</p>
           </div>
           <div class="method-grid">
           <ol class="funnel" data-reveal>
-            <li><strong>1,247</strong><span>records identified</span></li>
-            <li><strong>1,044</strong><span>titles and abstracts screened</span></li>
-            <li><strong>430</strong><span>full texts assessed</span></li>
-            <li><strong>212</strong><span>works reviewed</span></li>
+            <li><strong>225</strong><span>research reports</span></li>
+            <li><strong>9</strong><span>standards and policy documents</span></li>
+            <li><strong>8</strong><span>software and systems</span></li>
+            <li><strong>242</strong><span>works reviewed</span></li>
           </ol>
-          <figure class="paper-figure framed-figure" data-reveal style="--ar: 2.220">
-            <a class="figure-zoom" href="assets/figures/timeline.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/timeline.webp" alt="Timeline of generation methods from autoencoder face swaps in 2017 to joint audio-video generation in 2025 and 2026, showing whether assumptions A1, A2, and A5b hold in each period." width="2000" height="901" loading="lazy"></a>
+          <figure class="paper-figure framed-figure" data-reveal style="--ar: 2.230">
+            <a class="figure-zoom" href="assets/figures/timeline.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/timeline.webp" alt="Timeline of generation methods from autoencoder face swaps in 2017 to joint audio-video generation in 2025 and 2026, showing whether assumptions A1, A2, and A5b hold in each period." width="2000" height="897" loading="lazy"></a>
             <figcaption>Generation methods by approximate period of prominence, and whether A1, A2, and A5b still hold.</figcaption>
           </figure>
           </div>
@@ -232,27 +229,27 @@
             <p>See how the works cited in the survey connect in the <a href="map.html">paper map</a>.</p>
           </div>
           <div class="stats-grid">
-            <article data-reveal><strong>212</strong><span>works reviewed</span></article>
-            <article data-reveal><strong>75%</strong><span>peer-reviewed</span></article>
-            <article data-reveal><strong>76%</strong><span>on creation and detection</span></article>
-            <article data-reveal><strong>13%</strong><span>on distribution, provenance, and remediation</span></article>
+            <article data-reveal><strong>242</strong><span>works reviewed</span></article>
+            <article data-reveal><strong>62%</strong><span>from 2024 or later</span></article>
+            <article data-reveal><strong>78%</strong><span>on creation and detection</span></article>
+            <article data-reveal><strong>17%</strong><span>on distribution, provenance, and remediation</span></article>
           </div>
           <div class="profile-grid">
-          <figure class="figure-card" data-reveal style="--ar: 1.139">
-            <a class="figure-zoom" href="assets/figures/stage-coverage.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/stage-coverage.webp" alt="Share of the corpus by lifecycle stage: creation 38%, detection 38%, foundations and other 11%, provenance 6%, remediation 4%, distribution 3%." width="1600" height="1405" loading="lazy"></a>
-            <figcaption>Share of works by lifecycle stage.</figcaption>
+          <figure class="figure-card" data-reveal style="--ar: 1.416">
+            <a class="figure-zoom" href="assets/figures/stage-coverage.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/stage-coverage.webp" alt="Works by primary topic: detection 109 (45.0%), creation 79 (32.6%), provenance 16 (6.6%), remediation 15 (6.2%), foundations 14 (5.8%), distribution 9 (3.7%)." width="1600" height="1130" loading="lazy"></a>
+            <figcaption>Primary topic and share of the corpus.</figcaption>
           </figure>
-          <figure class="figure-card" data-reveal style="--ar: 1.139">
-            <a class="figure-zoom" href="assets/figures/venues.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/venues.webp" alt="Works by publication venue, led by CVPR with 42 and arXiv or preprint with 36." width="1600" height="1405" loading="lazy"></a>
-            <figcaption>Works by publication source.</figcaption>
+          <figure class="figure-card" data-reveal style="--ar: 1.416">
+            <a class="figure-zoom" href="assets/figures/venues.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/venues.webp" alt="Works by source, led by CVPR with 56 and preprints with 53." width="1600" height="1130" loading="lazy"></a>
+            <figcaption>Publication venues and other sources.</figcaption>
           </figure>
-          <figure class="figure-card" data-reveal style="--ar: 1.158">
-            <a class="figure-zoom" href="assets/figures/year-role.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/year-role.webp" alt="Works per year by generation or detection role, peaking at 59 in 2024; 2026 is partial." width="1600" height="1382" loading="lazy"></a>
-            <figcaption>Works per year by role. 2026 covers January to August.</figcaption>
+          <figure class="figure-card" data-reveal style="--ar: 1.416">
+            <a class="figure-zoom" href="assets/figures/year-role.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/year-role.webp" alt="Works per year by primary role, peaking at 61 in 2024, with 44 in both 2025 and 2026." width="1600" height="1130" loading="lazy"></a>
+            <figcaption>Works per year by primary role.</figcaption>
           </figure>
-          <figure class="figure-card" data-reveal style="--ar: 1.159">
-            <a class="figure-zoom" href="assets/figures/arms-race.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/arms-race.webp" alt="Cumulative generation and detection works, reaching 83 and 85 in 2026." width="1600" height="1380" loading="lazy"></a>
-            <figcaption>Cumulative generation and detection works.</figcaption>
+          <figure class="figure-card" data-reveal style="--ar: 1.416">
+            <a class="figure-zoom" href="assets/figures/arms-race.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/arms-race.webp" alt="Cumulative works on generation and detection, reaching 93 and 109 in 2026." width="1600" height="1130" loading="lazy"></a>
+            <figcaption>Cumulative works on generation and detection.</figcaption>
           </figure>
           </div>
         </div>
@@ -269,38 +266,38 @@
           </div>
           <div class="results">
             <article class="result" data-reveal>
-              <h3>Few of the 49 detectors handle both new data and lost signal.</h3>
-              <p><b>32</b> are designed and evaluated for unseen data (A3), but only <b>4</b> for processing such as compression (A4). Only <b>3</b> do both: ID-Reveal, LipForensics, and LAA-Net.</p>
+              <h3>Few of the 63 detectors handle both new data and lost signal.</h3>
+              <p><b>44</b> are designed and evaluated for unseen data (A3), but only <b>6</b> for processing such as compression (A4). Only <b>5</b> do both: ID-Reveal, LipForensics, LAA-Net, GLAD, and PhysAcou.</p>
               <figure class="code-chart">
               <div class="code-key"><span><i class="k0"></i>Mitigates (M)</span><span><i class="k1"></i>Depends (D)</span><span><i class="k2"></i>Not applicable (–)</span></div>
-              <div class="code-row"><span class="code-name"><b>A1</b> Boundary</span><span class="code-bar"><i class="k0" style="flex:1" title="Mitigates (M): 1">1</i><i class="k1" style="flex:14" title="Depends (D): 14">14</i><i class="k2" style="flex:34" title="Not applicable (–): 34">34</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A2</b> Fingerprint</span><span class="code-bar"><i class="k0" style="flex:31" title="Mitigates (M): 31">31</i><i class="k1" style="flex:14" title="Depends (D): 14">14</i><i class="k2" style="flex:4" title="Not applicable (–): 4">4</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A3</b> Train–test similarity</span><span class="code-bar"><i class="k0" style="flex:32" title="Mitigates (M): 32">32</i><i class="k1" style="flex:15" title="Depends (D): 15">15</i><i class="k2" style="flex:2" title="Not applicable (–): 2">2</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A4</b> Signal survival</span><span class="code-bar"><i class="k0" style="flex:4" title="Mitigates (M): 4">4</i><i class="k1" style="flex:45" title="Depends (D): 45">45</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A5a</b> One modality suffices</span><span class="code-bar"><i class="k0" style="flex:8" title="Mitigates (M): 8">8</i><i class="k1" style="flex:41" title="Depends (D): 41">41</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A5b</b> Independent edits</span><span class="code-bar"><i class="k1" style="flex:4" title="Depends (D): 4">4</i><i class="k2" style="flex:45" title="Not applicable (–): 45">45</i></span></div>
-              <figcaption>49 detectors, counted from Table 3 of the paper.</figcaption>
+              <div class="code-row"><span class="code-name"><b>A1</b> Boundary</span><span class="code-bar"><i class="k0" style="flex:4" title="Mitigates (M): 4">4</i><i class="k1" style="flex:19" title="Depends (D): 19">19</i><i class="k2" style="flex:40" title="Not applicable (–): 40">40</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A2</b> Fingerprint</span><span class="code-bar"><i class="k0" style="flex:41" title="Mitigates (M): 41">41</i><i class="k1" style="flex:18" title="Depends (D): 18">18</i><i class="k2" style="flex:4" title="Not applicable (–): 4">4</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A3</b> Train–test similarity</span><span class="code-bar"><i class="k0" style="flex:44" title="Mitigates (M): 44">44</i><i class="k1" style="flex:17" title="Depends (D): 17">17</i><i class="k2" style="flex:2" title="Not applicable (–): 2">2</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A4</b> Signal survival</span><span class="code-bar"><i class="k0" style="flex:6" title="Mitigates (M): 6">6</i><i class="k1" style="flex:57" title="Depends (D): 57">57</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A5a</b> One modality suffices</span><span class="code-bar"><i class="k0" style="flex:17" title="Mitigates (M): 17">17</i><i class="k1" style="flex:46" title="Depends (D): 46">46</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A5b</b> Independent edits</span><span class="code-bar"><i class="k1" style="flex:10" title="Depends (D): 10">10</i><i class="k2" style="flex:53" title="Not applicable (–): 53">53</i></span></div>
+              <figcaption>63 detectors, counted from Table 3 of the paper.</figcaption>
             </figure>
             </article>
             <article class="result" data-reveal>
-              <h3>Few of the 23 benchmarks control both new data and processing.</h3>
-              <p><b>15</b> provide disjoint splits (A3), but only <b>2</b> label processing conditions (A4): FaceForensics++ and the ASVspoof series. <b>None</b> controls all six factors.</p>
+              <h3>Few of the 35 benchmarks control both new data and processing.</h3>
+              <p><b>21</b> provide disjoint splits (A3), but only <b>4</b> label processing conditions (A4): FaceForensics++, the ASVspoof series, DecepTIV, and AT-ADD. <b>None</b> controls all six factors.</p>
               <figure class="code-chart">
               <div class="code-key"><span><i class="k0"></i>Controlled (C)</span><span><i class="k1"></i>Uncontrolled (U)</span><span><i class="k2"></i>Absent (N)</span></div>
-              <div class="code-row"><span class="code-name"><b>A1</b> Boundary</span><span class="code-bar"><i class="k0" style="flex:9" title="Controlled (C): 9">9</i><i class="k1" style="flex:1" title="Uncontrolled (U): 1">1</i><i class="k2" style="flex:13" title="Absent (N): 13">13</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A2</b> Fingerprint</span><span class="code-bar"><i class="k0" style="flex:11" title="Controlled (C): 11">11</i><i class="k1" style="flex:10" title="Uncontrolled (U): 10">10</i><i class="k2" style="flex:2" title="Absent (N): 2">2</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A3</b> Train–test similarity</span><span class="code-bar"><i class="k0" style="flex:15" title="Controlled (C): 15">15</i><i class="k1" style="flex:6" title="Uncontrolled (U): 6">6</i><i class="k2" style="flex:2" title="Absent (N): 2">2</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A4</b> Signal survival</span><span class="code-bar"><i class="k0" style="flex:2" title="Controlled (C): 2">2</i><i class="k1" style="flex:8" title="Uncontrolled (U): 8">8</i><i class="k2" style="flex:13" title="Absent (N): 13">13</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A5a</b> One modality suffices</span><span class="code-bar"><i class="k0" style="flex:5" title="Controlled (C): 5">5</i><i class="k1" style="flex:4" title="Uncontrolled (U): 4">4</i><i class="k2" style="flex:14" title="Absent (N): 14">14</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A5b</b> Independent edits</span><span class="code-bar"><i class="k1" style="flex:2" title="Uncontrolled (U): 2">2</i><i class="k2" style="flex:21" title="Absent (N): 21">21</i></span></div>
-              <figcaption>23 benchmarks, counted from Table 6 of the paper.</figcaption>
+              <div class="code-row"><span class="code-name"><b>A1</b> Boundary</span><span class="code-bar"><i class="k0" style="flex:16" title="Controlled (C): 16">16</i><i class="k1" style="flex:2" title="Uncontrolled (U): 2">2</i><i class="k2" style="flex:17" title="Absent (N): 17">17</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A2</b> Fingerprint</span><span class="code-bar"><i class="k0" style="flex:17" title="Controlled (C): 17">17</i><i class="k1" style="flex:16" title="Uncontrolled (U): 16">16</i><i class="k2" style="flex:2" title="Absent (N): 2">2</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A3</b> Train–test similarity</span><span class="code-bar"><i class="k0" style="flex:21" title="Controlled (C): 21">21</i><i class="k1" style="flex:10" title="Uncontrolled (U): 10">10</i><i class="k2" style="flex:4" title="Absent (N): 4">4</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A4</b> Signal survival</span><span class="code-bar"><i class="k0" style="flex:4" title="Controlled (C): 4">4</i><i class="k1" style="flex:12" title="Uncontrolled (U): 12">12</i><i class="k2" style="flex:19" title="Absent (N): 19">19</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A5a</b> One modality suffices</span><span class="code-bar"><i class="k0" style="flex:8" title="Controlled (C): 8">8</i><i class="k1" style="flex:5" title="Uncontrolled (U): 5">5</i><i class="k2" style="flex:22" title="Absent (N): 22">22</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A5b</b> Independent edits</span><span class="code-bar"><i class="k0" style="flex:1" title="Controlled (C): 1">1</i><i class="k1" style="flex:3" title="Uncontrolled (U): 3">3</i><i class="k2" style="flex:31" title="Absent (N): 31">31</i></span></div>
+              <figcaption>35 benchmarks, counted from Table 6 of the paper.</figcaption>
             </figure>
             </article>
           </div>
           <div class="result-cards">
-            <article data-reveal><h3><strong>34</strong> of 49</h3><p>detectors use cues that do not involve a compositing boundary (A1).</p></article>
-            <article data-reveal><h3><strong>16</strong> of 32</h3><p>detectors that address new data are mainly tested on the same pair, from FaceForensics++ to Celeb-DF.</p></article>
-            <article data-reveal><h3><strong>14</strong> of 49</h3><p>detectors are explicitly evaluated on diffusion or foundation-model media; 33 report no such test.</p></article>
+            <article data-reveal><h3><strong>19</strong> of 23</h3><p>detectors that use boundary or local cues still depend on them (A1).</p></article>
+            <article data-reveal><h3><strong>18</strong> of 44</h3><p>detectors that address new data train on FaceForensics++ and test on Celeb-DF.</p></article>
+            <article data-reveal><h3><strong>23</strong> of 63</h3><p>detectors are explicitly tested on diffusion or foundation-model outputs; for 37, we found no such test.</p></article>
             <article data-reveal><h3><strong>0</strong> studies</h3><p>of propagation we reviewed reported how long a deepfake spreads before it is first detected.</p></article>
           </div>
         </div>
@@ -357,7 +354,7 @@
           </div>
           <div class="ack-band" id="acknowledgements" data-reveal>
             <p class="section-kicker">Acknowledgements</p>
-            <p>Resources used in preparing this research were provided, in part, by the Province of Ontario, the Government of Canada through CIFAR, and companies sponsoring the Vector Institute. This research was funded by the European Union’s Horizon Europe AIXPERT project (Grant Agreement No. 101214389).</p>
+            <p>Resources used in preparing this research were provided, in part, by the Province of Ontario and the Government of Canada through CIFAR, as well as companies sponsoring the Vector Institute. This research was funded by the European Union’s Horizon Europe research and innovation programme under the AIXPERT project (Grant Agreement No. 101214389), which aims to develop an agentic, multi-layered, GenAI-powered framework for creating explainable, accountable, and transparent AI systems.</p>
             <div class="partner-logos">
               <a href="https://vectorinstitute.ai/" aria-label="Vector Institute"><img src="assets/logos/vector-black.webp" alt="Vector Institute"></a>
               <a href="https://aixpert.eu/" aria-label="AIXPERT project"><img src="assets/logos/aixpert.webp" alt="AIXPERT"></a>

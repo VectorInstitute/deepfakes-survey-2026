@@ -37,7 +37,7 @@ The README is kept in sync with the final version of the paper:
 
 - The **paper list** covers the works cited in the paper, grouped using the paper's own table structure (Table 2 for generation families, Table 3 for detection families, Table 6 for benchmarks).
 - The **benchmark tags** follow Table 6.
-- The **figures** in `docs/images/` are exported at high resolution from the final paper: Figures 3a–3d from their source PDFs, the others from the compiled PDF.
+- The **figures** in `docs/images/` are exported at high resolution from the final paper.
 
 If you change a table or figure in the paper, regenerate the corresponding part here rather than editing the rendered output.
 

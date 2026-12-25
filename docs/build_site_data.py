@@ -371,10 +371,10 @@ def main() -> None:
 
     # Checks: the codes reproduce the counts in the paper (Section 7).
     n = lambda rows, c, v: sum(r[c] == v for r in rows)   # noqa: E731
-    assert (len(det_rows), len(ben_rows)) == (49, 23)
-    assert (n(det_rows, "A3", "M"), n(det_rows, "A4", "M"), n(det_rows, "A4", "D"), n(det_rows, "A1", "n/a")) == (32, 4, 45, 34)
-    assert (n(ben_rows, "A3", "C"), n(ben_rows, "A4", "C"), n(ben_rows, "A2", "C"), n(ben_rows, "A1", "C"), n(ben_rows, "A5a", "C")) == (15, 2, 11, 9, 5)
-    assert sum("det" in p for p in papers) == 49 and not (set(det) | set(ben)) - set(entries)
+    assert (len(det_rows), len(ben_rows)) == (63, 35)
+    assert (n(det_rows, "A3", "M"), n(det_rows, "A4", "M"), n(det_rows, "A4", "D"), n(det_rows, "A1", "n/a")) == (44, 6, 57, 40)
+    assert (n(ben_rows, "A3", "C"), n(ben_rows, "A4", "C"), n(ben_rows, "A2", "C"), n(ben_rows, "A1", "C"), n(ben_rows, "A5a", "C")) == (21, 4, 17, 16, 8)
+    assert sum("det" in p for p in papers) == 63 and not (set(det) | set(ben)) - set(entries)
 
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"components": components, "papers": papers,
