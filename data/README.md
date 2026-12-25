@@ -9,4 +9,4 @@ These are the **final, human-verified codes** behind Table 3 (49 detectors) and 
 | [`A1-A5 coded data.xlsx`](A1-A5%20coded%20data.xlsx) | The same two tables in Excel, plus counts |
 | [`CODEBOOK.md`](CODEBOOK.md) | Coding rules and the full procedure |
 
-Two language models produced the initial codes. The authors resolved disagreements, and human reviewers verified the final codes but did not independently recode the studies. Counts describe this sample only.
+Two language models produced the initial codes. The authors resolved disagreements, and human reviewers verified the final codes.
