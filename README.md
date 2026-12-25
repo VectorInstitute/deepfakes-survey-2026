@@ -1,5 +1,5 @@
 <h1 align="center">Deepfakes in the Foundation-Model Era</h1>
-<h3 align="center">A Survey of Forensics, Generation and Distribution Across Social Media Lifecycle</h3>
+<h3 align="center">A Survey of Forensics, Generation and Distribution Across the Social Media Lifecycle</h3>
 
 <p align="center">
   <b>Shaina Raza</b><sup>1</sup> · <b>Jessee Ho</b><sup>1</sup> · <b>Ahmed Y. Radwan</b><sup>1</sup> · <b>Mohamed Hafez</b><sup>1</sup> · <b>Siddharth Arora</b><sup>2</sup><br>
@@ -21,7 +21,7 @@
 
 ---
 
-Deepfake detection is usually measured on curated benchmarks, yet most synthetic video reaches an audience through social media platforms that compress, resize, re-encode, crop, and repost it. This survey reviews 242 works across the full lifecycle, from generation and detection to distribution, provenance, and remediation, and asks:
+Deepfake detection is usually measured on curated benchmarks, yet synthetic video often reaches audiences through social media platforms that compress, resize, re-encode, crop, and repost it. This survey reviews 242 works across the full lifecycle, from generation and detection to distribution, provenance, and remediation, and asks:
 
 > **Does the evidence a detector depends on still exist when a decision has to be made?**
 
@@ -387,13 +387,9 @@ Section 3, organized by manipulation target, because the target determines what 
 </details>
 
 <details>
-<summary><strong>Text-to-video generation</strong> &nbsp;<sub>11 entries</sub></summary>
+<summary><strong>Text-to-video generation</strong> &nbsp;<sub>10 entries</sub></summary>
 
 > No compositing boundary separates original and synthetic regions, so `A1` does not hold.
-
-**2026**
-
-- [2026] **Generate videos with Veo 3.1 in Gemini API** *Google* [[paper](https://web.archive.org/web/20260605163853/https://ai.google.dev/gemini-api/docs/video)]
 
 **2025**
 
@@ -453,12 +449,13 @@ Section 3, organized by manipulation target, because the target determines what 
 </details>
 
 <details>
-<summary><strong>Joint and conditioned audio-video generation</strong> &nbsp;<sub>5 entries</sub></summary>
+<summary><strong>Joint and conditioned audio-video generation</strong> &nbsp;<sub>6 entries</sub></summary>
 
 > `A5b` fails when one model generates both streams, and holds only partly when one stream guides the other. `A1` does not hold for fully generated clips.
 
 **2026**
 
+- [2026] **Generate videos with Veo 3.1 in Gemini API** *Google* [[paper](https://web.archive.org/web/20260605163853/https://ai.google.dev/gemini-api/docs/video)]
 - [2026] **JavisDiT: Joint Audio-Video Diffusion Transformer with Hierarchical Spatio-Temporal Prior Synchronization** *Kai Liu et al.* [[paper](https://arxiv.org/abs/2503.23377)] [[code](https://github.com/JavisVerse/JavisDiT)]
 
 **2025**
@@ -565,13 +562,14 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 </details>
 
 <details>
-<summary><strong>CNN-based detection</strong> &nbsp;<sub>11 entries</sub></summary>
+<summary><strong>CNN-based detection</strong> &nbsp;<sub>12 entries</sub></summary>
 
 > `A3` dominant: performance stays sensitive to differences between training and deployment distributions.
 
 **2024**
 
 - [2024] **LAA-Net: Localized artifact attention network for quality-agnostic and generalizable deepfake detection** *Dat Nguyen et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.01647)] [[code](https://github.com/10Ring/LAA-Net)]
+- [2024] **Transcending forgery specificity with latent space augmentation for generalizable deepfake detection** *Zhiyuan Yan et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00858)] [[code](https://github.com/SCLBD/DeepfakeBench)]
 
 **2023**
 
@@ -631,7 +629,7 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 </details>
 
 <details>
-<summary><strong>Foundation-model-adapted</strong> &nbsp;<sub>10 entries</sub></summary>
+<summary><strong>Foundation-model-adapted</strong> &nbsp;<sub>9 entries</sub></summary>
 
 > Broader pre-training reduces rather than eliminates sensitivity to unseen deployment distributions (`A3`).
 
@@ -650,7 +648,6 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 **2024**
 
 - [2024] **CLIPping the deception: Adapting vision-language models for universal deepfake detection** *Sohail Ahmed Khan et al.* [[paper](https://doi.org/10.1145/3652583.3658035)] [[code](https://github.com/sohailahmedkhan/CLIPping-the-Deception)]
-- [2024] **Transcending forgery specificity with latent space augmentation for generalizable deepfake detection** *Zhiyuan Yan et al.* [[paper](https://doi.org/10.1109/cvpr52733.2024.00858)] [[code](https://github.com/SCLBD/DeepfakeBench)]
 
 **2023**
 
@@ -904,7 +901,7 @@ Section 5: what happens to forensic evidence after content enters social media.
 Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels and varies by design) and which vary *uncontrolled* (without labels). Factors that are not listed do not vary.
 
 <details>
-<summary><strong>Video and visual benchmarks</strong> &nbsp;<sub>14 entries</sub></summary>
+<summary><strong>Video and visual benchmarks</strong> &nbsp;<sub>15 entries</sub></summary>
 
 **2026**
 
@@ -915,6 +912,7 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 - [2026] **DeMamba: AI-generated video detection on million-scale GenVideo benchmark** *Haoxing Chen et al.* [[paper](https://doi.org/10.1007/s11432-024-4894-0)] [[code](https://github.com/chenhaoxing/DeMamba)] [[data](https://modelscope.cn/collections/Gen-Video-7de46cd6846f4e)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · 1.21M real / 1.08M fake · V · Binary detection</sub>
 - [2026] **Stop My Dancing! Understanding, Detecting and Attributing Motion-Aware Deepfake Videos** *Fazhong Liu et al.* [[paper](https://doi.org/10.1145/3830454.3832634)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · uncontrolled `A4` · 1,363 real / 30,122 generated clips · V · Motion-aware detection and attribution</sub>
 - [2026] **TalkingHeadBench: A multi-modal benchmark & analysis of talking-head DeepFake detection** *Xinqi Xiong et al.* [[paper](https://doi.org/10.1109/wacv61042.2026.00403)] [[data](https://huggingface.co/datasets/luchaoqi/TalkingHeadBench)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · 2,312 real / 2,994 fake · AV · Binary detection</sub>
+- [2026] **Why Does Deepfake Detection Fail in the Real World? A Comprehensive Study and Dataset** *Yuzhou Yang et al.* [[paper](https://arxiv.org/abs/2611.35896)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1` · uncontrolled `A2–A4` · >50,000 source clips · I/V · Detection under real-world distribution shifts</sub>
 - [2026] **Your One-Stop Solution for AI-Generated Video Detection** *Long Ma et al.* [[paper](https://arxiv.org/abs/2601.11035)] [[data](https://huggingface.co/datasets/AIGVDBench/AIGVDBench)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3` · 20K real / 422K fake · V · Detection; cross-generator generalisation</sub>
 
 **2024**
@@ -967,7 +965,7 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 </details>
 
 <details>
-<summary><strong>Audio–visual and multimodal benchmarks</strong> &nbsp;<sub>13 entries</sub></summary>
+<summary><strong>Audio–visual and multimodal benchmarks</strong> &nbsp;<sub>12 entries</sub></summary>
 
 **2026**
 
@@ -977,7 +975,6 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 - [2026] **MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake** *Shaina Raza et al.* [[paper](https://arxiv.org/abs/2611.31301)] [[data](https://huggingface.co/datasets/vector-institute/Mozaic)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1–A3, A5a` · 137,745 clips · AV · Separate audio and video labels; manipulation type; identity verification; explanation</sub>
 - [2026] **The DeepSpeak dataset** *Sarah Barrington et al.* [[paper](https://arxiv.org/abs/2408.05366)] [[data v2](https://huggingface.co/datasets/faridlab/deepspeak_v2)] [[data v1](https://huggingface.co/datasets/faridlab/deepspeak_v1)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1, A3` · uncontrolled `A2, A5a` · 16,043 real / 14,005 fake; >100 h · AV · Binary detection</sub>
 - [2026] **VMD-FACT: A New Video Dataset and MLLM-based method for Detecting Realistic AI-Generated Video Misinformation** *Yongkang Zhang et al.* [[paper](https://doi.org/10.1109/cvpr54509.2026.01987)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>uncontrolled `A1–A3, A5a` · 9,049 claim–video pairs · AV + text · Video misinformation detection and attribution</sub>
-- [2026] **Why Does Deepfake Detection Fail in the Real World? A Comprehensive Study and Dataset** *Yuzhou Yang et al.* [[paper](https://arxiv.org/abs/2611.35896)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A1` · uncontrolled `A2–A4` · >50,000 source clips · I/V · Detection under real-world distribution shifts</sub>
 
 **2025**
 
@@ -1075,7 +1072,7 @@ If you find this survey useful in your research, please cite:
 @article{raza2027deepfakes,
   title     = {Deepfakes in the Foundation-Model Era: A Survey of
                Forensics, Generation and Distribution Across
-               Social Media Lifecycle},
+               the Social Media Lifecycle},
   author    = {Raza, Shaina and Ho, Jessee and Radwan, Ahmed Y.
                and Hafez, Mohamed and Arora, Siddharth},
   journal   = {SSRN Electronic Journal},
