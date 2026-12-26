@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419"><img src="https://img.shields.io/badge/SSRN-7761419-b31b1b" alt="SSRN preprint"></a>
-  <a href="https://vectorinstitute.github.io/deepfakes-survey-2026/"><img src="https://img.shields.io/badge/Website-project%20page-2E3D4F" alt="Project website"></a>
-  <a href="https://vectorinstitute.github.io/deepfakes-survey-2026/map.html"><img src="https://img.shields.io/badge/Paper%20map-explore-4b35a3" alt="Paper map"></a>
+  <a href="https://vectorinstitute.github.io/deepfakes-survey/"><img src="https://img.shields.io/badge/Website-project%20page-2E3D4F" alt="Project website"></a>
+  <a href="https://vectorinstitute.github.io/deepfakes-survey/map.html"><img src="https://img.shields.io/badge/Paper%20map-explore-4b35a3" alt="Paper map"></a>
   <a href="#papers"><img src="https://img.shields.io/badge/Corpus-242%20works-blue" alt="Corpus: 242 works"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT license"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="Pull requests welcome"></a>
@@ -73,7 +73,7 @@ Detectors rely on assumptions about the evidence available to them. The survey g
 ## Repository
 
 ```
-deepfakes-survey-2026/
+deepfakes-survey/
 ├── README.md        the paper list
 ├── data/            final A1–A5 codes for 63 detectors and 35 benchmarks, with the codebook
 ├── docs/            the project website and paper map
@@ -1062,7 +1062,7 @@ The prior reviews compared in Table 1.
 
 ## Contributing
 
-To add a paper or dataset, or to correct an entry or an A1–A5 code, open a pull request or an [issue](https://github.com/VectorInstitute/deepfakes-survey-2026/issues). The entry format is in [CONTRIBUTING.md](CONTRIBUTING.md).
+To add a paper or dataset, or to correct an entry or an A1–A5 code, open a pull request or an [issue](https://github.com/VectorInstitute/deepfakes-survey/issues). The entry format is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Citation
 

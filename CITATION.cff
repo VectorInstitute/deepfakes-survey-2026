@@ -23,8 +23,8 @@ authors:
   - family-names: Arora
     given-names: Siddharth
     affiliation: "University of Oxford"
-repository-code: "https://github.com/VectorInstitute/deepfakes-survey-2026"
-url: "https://vectorinstitute.github.io/deepfakes-survey-2026/"
+repository-code: "https://github.com/VectorInstitute/deepfakes-survey"
+url: "https://vectorinstitute.github.io/deepfakes-survey/"
 identifiers:
   - type: doi
     value: 10.2139/ssrn.7761419
